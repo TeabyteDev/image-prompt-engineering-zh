@@ -1,0 +1,4 @@
+interface:
+  display_name: "Img2Prompt"
+  short_description: "Turn a reference image into a first ComfyUI prompt"
+  default_prompt: "Use $img2prompt-v1-0 to analyze this image and produce a first-run ComfyUI prompt."

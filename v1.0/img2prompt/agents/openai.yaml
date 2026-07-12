@@ -1,0 +1,4 @@
+interface:
+  display_name: "Image Reconstruction Prompt"
+  short_description: "Turn reference images into reconstruction prompts"
+  default_prompt: "Use $img2prompt to create a reconstruction prompt and workflow for this reference image."

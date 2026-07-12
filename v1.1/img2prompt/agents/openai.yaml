@@ -1,0 +1,4 @@
+interface:
+  display_name: "Image Reconstruction Prompt"
+  short_description: "Reconstruct reference images through prompt iteration"
+  default_prompt: "Use $img2prompt to create and iteratively refine a reconstruction plan for this reference image."

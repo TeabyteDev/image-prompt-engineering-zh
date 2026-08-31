@@ -1,0 +1,11 @@
+# Local artifact backups
+*.7z
+*.zip
+*.rar
+
+# Local handoff docs (not part of the version skill)
+/docs/
+
+# Third-party upstream sources are kept local only.
+# Runtime data lives in v0/catalogs/; see v0/catalogs/manifests/sources.json.
+/v0/sources/

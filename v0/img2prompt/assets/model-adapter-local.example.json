@@ -1,0 +1,12 @@
+{
+  "name": "my-sdxl-comfyui-workflow",
+  "profile": "weighted-tags",
+  "supports_negative_prompt": true,
+  "supports_weights": true,
+  "supports_reference_image": true,
+  "supports_seed": true,
+  "supports_mask": true,
+  "supported_modes": ["t2i", "img2img", "inpaint"],
+  "supported_controls": ["aspect_ratio", "width", "height", "seed", "reference_strength", "denoise", "structural_control", "mask", "mask_path", "steps", "cfg", "sampler", "scheduler"],
+  "notes": "Pair with a verified ComfyUI mapping file; do not infer node IDs."
+}

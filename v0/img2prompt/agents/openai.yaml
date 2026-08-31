@@ -1,0 +1,4 @@
+interface:
+  display_name: "Img2Prompt V0"
+  short_description: "Reconstruct reference images with model-specific prompts."
+  default_prompt: "Analyze this reference image and create a reconstruction package for my target image model. Do not generate until I approve."

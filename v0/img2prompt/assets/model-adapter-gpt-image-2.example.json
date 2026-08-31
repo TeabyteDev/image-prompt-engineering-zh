@@ -1,0 +1,12 @@
+{
+  "name": "gpt-image-2",
+  "profile": "natural",
+  "supports_negative_prompt": false,
+  "supports_weights": false,
+  "supports_reference_image": true,
+  "supports_seed": false,
+  "supports_mask": false,
+  "supported_modes": ["t2i", "edit"],
+  "supported_controls": [],
+  "notes": "Use direct natural-language image descriptions. Confirm the current API/UI image-size and edit controls before adding provider-specific parameters."
+}

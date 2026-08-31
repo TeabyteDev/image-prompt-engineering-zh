@@ -1,0 +1,7 @@
+{
+  "source": "https://gelbooru.com/index.php",
+  "imported_at": "2026-07-12T15:55:38Z",
+  "records_written_this_run": 100,
+  "last_after_id": 0,
+  "output": "tags.jsonl"
+}

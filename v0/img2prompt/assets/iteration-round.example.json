@@ -1,0 +1,22 @@
+{
+  "candidate": "outputs/round-1.png",
+  "breakdown": {
+    "composition": 18,
+    "subject": 20,
+    "light_environment": 14,
+    "style_material": 12
+  },
+  "largest_mismatches": [
+    "camera is too high",
+    "umbrella is opaque"
+  ],
+  "prompt_delta": [
+    "added low camera angle"
+  ],
+  "parameter_delta": {
+    "seed": 12345
+  },
+  "control_delta": {
+    "denoise": 0.38
+  }
+}

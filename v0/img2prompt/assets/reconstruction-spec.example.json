@@ -1,0 +1,74 @@
+{
+  "mode": "t2i",
+  "target": "sdxl",
+  "anchor_layout": [
+    "vertical 2:3 frame",
+    "full-body subject centered, low camera angle"
+  ],
+  "anchor_subject": [
+    "one adult woman",
+    "long black hair, white coat, holding a transparent umbrella"
+  ],
+  "scene_light": [
+    "rainy neon street at night",
+    "blue and magenta backlighting, wet pavement reflections"
+  ],
+  "medium": [
+    "cinematic digital illustration"
+  ],
+  "style_optional": [
+    "clean detailed rendering"
+  ],
+  "tag_queries": {
+    "layout": ["full body", "low angle"],
+    "subject": ["1girl", "long hair", "black hair", "coat", "umbrella"],
+    "scene_light": ["rain", "night", "backlighting"],
+    "medium": [],
+    "style_optional": []
+  },
+  "tag_terms": [
+    "1girl",
+    "umbrella",
+    "rain",
+    "night",
+    "backlighting"
+  ],
+  "tag_blocks": {
+    "layout": [],
+    "subject": ["1girl", "umbrella"],
+    "scene_light": ["rain", "night", "backlighting"],
+    "medium": [],
+    "style_optional": []
+  },
+  "negative": [
+    "extra person",
+    "cropped feet",
+    "text watermark"
+  ],
+  "negative_tag_terms": [
+    "multiple_girls",
+    "text",
+    "watermark"
+  ],
+  "emphasis": [
+    {"text": "umbrella", "weight": 1.15}
+  ],
+  "controls": {
+    "aspect_ratio": "2:3",
+    "seed": 12345,
+    "reference_strength": null,
+    "denoise": null,
+    "structural_control": null
+  },
+  "must_match": [
+    "one adult woman",
+    "transparent umbrella",
+    "rainy night"
+  ],
+  "tag_coverage": {
+    "one adult woman": ["1girl"],
+    "transparent umbrella": ["umbrella"],
+    "rainy night": ["rain", "night", "backlighting"]
+  },
+  "uncertainties": []
+}

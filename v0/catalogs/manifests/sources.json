@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-16T14:12:47Z",
+  "sources": {
+    "danbooru_diffusion_prompt_builder": {
+      "url": "https://github.com/wfjsw/danbooru-diffusion-prompt-builder",
+      "revision": "bb52582cfadcca0b1741e49c1518ab5bf9a616c8",
+      "license": "AGPL-3.0 (upstream LICENSE retained in sources/)",
+      "status": "imported",
+      "summary": {
+        "records": 3378,
+        "aliases": 1677,
+        "yaml_files": 45,
+        "source_hash": "d5b131492f3a1e7bff8784ff0cbb98d9cce1fda4806a7282bbce95bd5a867ae6",
+        "catalog": "catalogs/tags/tag-supermarket.jsonl"
+      }
+    },
+    "artist_generator": {
+      "url": "https://github.com/Tera-Dark/artist-generator",
+      "revision": "156debe274753514339a485b403ac5090a6ff295",
+      "license": "No license file found in checked-out upstream repository; reference-only pending clarification.",
+      "status": "imported_reference_only",
+      "summary": {
+        "records": 43743,
+        "source_hash": "e46ecb16564ff5e562197ec5999e196cb5de31993f652006871b85c07408f839",
+        "catalog_root": "catalogs/artists/shards"
+      }
+    },
+    "gelbooru": {
+      "url": "https://gelbooru.com/index.php?page=dapi&s=tag&q=index",
+      "license": "Not verified by this project.",
+      "status": "partial_import",
+      "requirements": [
+        "GELBOORU_USER_ID",
+        "GELBOORU_API_KEY"
+      ],
+      "summary": {
+        "status": "partial_import",
+        "records": 100,
+        "last_import": {
+          "source": "https://gelbooru.com/index.php",
+          "imported_at": "2026-07-12T15:55:38Z",
+          "records_written_this_run": 100,
+          "last_after_id": 0,
+          "output": "tags.jsonl"
+        }
+      }
+    },
+    "dressing_doll_tags": {
+      "license": "User-supplied local reference; no license file found at import time. Preserve provenance and verify redistribution rights.",
+      "status": "imported_reference_only",
+      "summary": {
+        "status": "imported_reference_only",
+        "records": 1919,
+        "last_import": {
+          "source": "user-supplied local Dressing-doll reference",
+          "source_root_name": "Kisegaeningyou-main",
+          "license": "No license file found in the supplied folder; reference-only, do not redistribute without verification.",
+          "imported_at": "2026-08-16T14:07:43Z",
+          "description_files": 374,
+          "unique_terms": 1919,
+          "occurrences": 4318,
+          "source_tree_sha256": "1607e63dc649fc232ea5f8e69fc778850660f42b7f7e0586f24794f2b606cd2f",
+          "catalog": "terms.jsonl"
+        }
+      }
+    },
+    "google_sheet_style_recipes": {
+      "url": "https://docs.google.com/spreadsheets/d/1eGBy8WKavBtG2SKz8p8coP4k-kMilweR70zCMj-QGbM/edit?gid=1674089997",
+      "license": "User-supplied public reference; preserve source rows and verify reuse rights before redistribution.",
+      "status": "imported",
+      "summary": {
+        "source_files": 1,
+        "records": 47,
+        "catalog": "catalogs/style-recipes/google-sheet-rows.jsonl"
+      }
+    }
+  }
+}

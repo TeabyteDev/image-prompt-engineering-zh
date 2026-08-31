@@ -1,0 +1,12 @@
+{
+  "name": "grok-imagine",
+  "profile": "natural",
+  "supports_negative_prompt": false,
+  "supports_weights": false,
+  "supports_reference_image": true,
+  "supports_seed": false,
+  "supports_mask": false,
+  "supported_modes": ["t2i", "edit"],
+  "supported_controls": ["aspect_ratio"],
+  "notes": "Use direct natural-language instructions. Confirm the current xAI surface/model and any edit parameters before submission."
+}

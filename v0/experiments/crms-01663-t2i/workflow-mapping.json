@@ -1,0 +1,7 @@
+{
+  "positive_prompt": {"node_id": "9", "input": "text"},
+  "negative_prompt": {"node_id": "6", "input": "text"},
+  "seed": {"node_id": "3", "input": "seed"},
+  "width": {"node_id": "2", "input": "width"},
+  "height": {"node_id": "2", "input": "height"}
+}

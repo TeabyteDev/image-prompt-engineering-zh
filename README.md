@@ -1,53 +1,51 @@
-# image-prompt-engineering-zh
+# Img2Prompt v1.0
 
-## 当前项目状态
+## 目的
 
-- **当前稳定版本**：未发布
-- **当前开发版本**：`img2prompt-v1.0`
-- **当前分支**：`codex/img2prompt-mvp`
-- **下一步唯一任务**：按版本隔离规则维护 `img2prompt-v1-0`，后续版本使用独立目录
+本文件夹保存第一个最小可用版本的 Img2Prompt Skill。
 
-完整状态以 [`docs/PROJECT_STATE.md`](docs/PROJECT_STATE.md) 为准。
+文件夹名使用 `img2prompt-v1-0`，因为 Skill 名称必须使用小写字母、数字和连字符。产品版本仍记作 **v1.0**。
 
-## 新会话必须先读
+v1.0 只验证这一条流程：
 
-进入仓库后，先确认工作区、分支和 Git 状态，再阅读：
+`上传图片 -> 视觉分析 -> ComfyUI Positive/Negative Prompt -> 手动跑一次首图`
 
-1. [`docs/PROJECT_STATE.md`](docs/PROJECT_STATE.md)
-2. [`docs/ROADMAP.md`](docs/ROADMAP.md)
-3. [`docs/DECISIONS.md`](docs/DECISIONS.md)
-4. [`docs/PROJECT_WORKFLOW.md`](docs/PROJECT_WORKFLOW.md)
-5. [`docs/CONTRIBUTING_FOR_CODEX.md`](docs/CONTRIBUTING_FOR_CODEX.md)
+## 已包含
 
-新会话必须复述本次唯一任务；范围未确认前，不得修改无关文件。
+- 分析一张上传的参考图。
+- 输出简短的图片分析。
+- 输出可直接复制的英文 `Positive Prompt`。
+- 输出短而有针对性的英文 `Negative Prompt`。
+- 只给出首轮运行所需的最少参数建议。
+- 说明如何把 Prompt 填入现有的 ComfyUI 工作流。
 
-## 长期协作文档
+## 明确不包含
 
-- [`docs/PROJECT_WORKFLOW.md`](docs/PROJECT_WORKFLOW.md)：会话角色和版本流程
-- [`docs/PROJECT_STATE.md`](docs/PROJECT_STATE.md)：唯一当前状态页
-- [`docs/ROADMAP.md`](docs/ROADMAP.md)：版本级路线图
-- [`docs/DECISIONS.md`](docs/DECISIONS.md)：关键决策记录
-- [`docs/SESSION_HANDOFF.md`](docs/SESSION_HANDOFF.md)：新会话启动模板和交接入口
-- [`docs/TEST_RECORDS.md`](docs/TEST_RECORDS.md)：测试记录规范
-- [`docs/CONTRIBUTING_FOR_CODEX.md`](docs/CONTRIBUTING_FOR_CODEX.md)：Git 和文件操作规则
+- 标签库。
+- 画师串或画风链。
+- 自动生成循环。
+- Prompt 数据库。
+- 自动控制 ComfyUI。
+- 复杂的 workflow JSON 或节点图。
 
-## 旧资料库
+## 文件说明
 
-旧资料库位于：
+- `SKILL.md`：Skill 的核心指令和 v1.0 行为。调用名为 `$img2prompt-v1-0`。
+- `agents/openai.yaml`：Skill 列表和调用入口所需的 UI 元数据。
 
-`C:\Users\Voldm\Desktop\image-prompt-engineering-zh-handoff`
+## 当前测试状态
 
-旧资料只作参考，不直接搬运其结构或旧版本文件。
+Skill 结构和 Prompt 交接流程已通过校验。已使用真实参考图尝试连接本地 ComfyUI，但当前运行环境在执行阶段失败：
 
-## 当前 Skill 版本
+`RuntimeError: hostbuf_file_reader_read failed`
 
-- [`img2prompt-v1-0/`](img2prompt-v1-0/)：Img2Prompt v1.0，当前最小可用版本。
-- 后续版本必须使用新的独立目录，例如 `img2prompt-v1-1/`，不得覆盖旧版本。
+重跑时推进到 `50% - UNet加载器`，随后界面显示 `Reconnecting`，没有生成首张图。运行环境排查暂时延期。
 
-## 如何新开一个版本会话
+## 版本隔离规则
 
-1. 由总协调会话先在 `docs/ROADMAP.md` 登记版本目标、包含项、不包含项和验收标准。
-2. 为该版本准备独立分支；并行工作必须使用独立 worktree 或独立目录。
-3. 使用 [`docs/SESSION_HANDOFF.md`](docs/SESSION_HANDOFF.md) 的启动模板。
-4. 第一条消息应说明会话角色、负责版本、工作区、分支、Git 状态和本次唯一任务。
-5. 版本实现会话完成后，更新状态、测试记录和交接文档；未经明确要求不提交、推送或创建 PR。
+每个版本都必须使用独立文件夹，不覆盖旧版本。例如：
+
+- `img2prompt-v1-0/`
+- `img2prompt-v1-1/`
+
+新版本应复制并独立演进，不直接修改已经冻结的旧版本。

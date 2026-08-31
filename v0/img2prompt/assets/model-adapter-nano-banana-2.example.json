@@ -1,0 +1,12 @@
+{
+  "name": "nano-banana-2",
+  "profile": "natural",
+  "supports_negative_prompt": false,
+  "supports_weights": false,
+  "supports_reference_image": true,
+  "supports_seed": false,
+  "supports_mask": false,
+  "supported_modes": ["t2i", "edit"],
+  "supported_controls": ["aspect_ratio", "image_size"],
+  "notes": "Use concise natural language and explicitly verify the active Gemini image model/API version before submitting a reference image."
+}

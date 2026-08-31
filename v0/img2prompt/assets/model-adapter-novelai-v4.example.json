@@ -1,0 +1,12 @@
+{
+  "name": "novelai-v4",
+  "profile": "novelai-tags",
+  "supports_negative_prompt": true,
+  "supports_weights": true,
+  "supports_reference_image": true,
+  "supports_seed": true,
+  "supports_mask": true,
+  "supported_modes": ["t2i", "img2img", "inpaint"],
+  "supported_controls": ["aspect_ratio", "seed", "reference_strength", "denoise", "mask", "mask_path"],
+  "notes": "Use verified tags and the V4 numeric emphasis syntax emitted by this adapter. Map reference_strength and denoise to the current Image2Image Strength and Noise controls in the selected NovelAI UI/API."
+}

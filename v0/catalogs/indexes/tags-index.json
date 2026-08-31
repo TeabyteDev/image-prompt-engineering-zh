@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "catalog": "catalogs/tags/tag-supermarket.jsonl",
+  "records": 3378,
+  "aliases": 1677,
+  "gelbooru": {
+    "status": "partial_import",
+    "records": 100,
+    "last_import": {
+      "source": "https://gelbooru.com/index.php",
+      "imported_at": "2026-07-12T15:55:38Z",
+      "records_written_this_run": 100,
+      "last_after_id": 0,
+      "output": "tags.jsonl"
+    }
+  },
+  "dressing_doll": {
+    "status": "imported_reference_only",
+    "records": 1919,
+    "last_import": {
+      "source": "user-supplied local Dressing-doll reference",
+      "source_root_name": "Kisegaeningyou-main",
+      "license": "No license file found in the supplied folder; reference-only, do not redistribute without verification.",
+      "imported_at": "2026-08-16T14:07:43Z",
+      "description_files": 374,
+      "unique_terms": 1919,
+      "occurrences": 4318,
+      "source_tree_sha256": "1607e63dc649fc232ea5f8e69fc778850660f42b7f7e0586f24794f2b606cd2f",
+      "catalog": "terms.jsonl"
+    }
+  }
+}

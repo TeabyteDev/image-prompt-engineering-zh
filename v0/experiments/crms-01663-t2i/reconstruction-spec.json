@@ -1,0 +1,84 @@
+{
+  "mode": "t2i",
+  "target": "CRMS_01663_ SD1.5 canvas workflow",
+  "anchor_layout": [
+    "landscape 3:2 frame",
+    "chest-up three-quarter side profile, subject positioned on the right half"
+  ],
+  "anchor_subject": [
+    "one adult anime woman",
+    "long white hair streaming left",
+    "golden eyes, looking to the side",
+    "black high-collared jacket with vivid red lining"
+  ],
+  "scene_light": [
+    "high-contrast red and black graphic background",
+    "crisp white rim highlights"
+  ],
+  "medium": [
+    "bold graphic anime illustration",
+    "clean black linework and flat cel shading"
+  ],
+  "style_optional": [
+    "sharp red-black-white palette"
+  ],
+  "tag_terms": [
+    "1girl",
+    "white hair",
+    "long hair",
+    "yellow eyes",
+    "profile",
+    "looking to the side",
+    "collared jacket",
+    "red background",
+    "black background"
+  ],
+  "tag_blocks": {
+    "layout": ["profile", "looking to the side"],
+    "subject": ["1girl", "white hair", "long hair", "yellow eyes", "collared jacket"],
+    "scene_light": ["red background", "black background"],
+    "medium": [],
+    "style_optional": []
+  },
+  "negative": [
+    "watermark",
+    "text",
+    "bad anatomy",
+    "bad hands",
+    "extra fingers",
+    "blurry"
+  ],
+  "negative_tag_terms": [
+    "watermark",
+    "text",
+    "blurry"
+  ],
+  "emphasis": [
+    {"text": "white hair", "weight": 1.15},
+    {"text": "profile", "weight": 1.1}
+  ],
+  "controls": {
+    "aspect_ratio": "3:2",
+    "seed": 54,
+    "steps": 50,
+    "cfg": 5.4,
+    "sampler": "dpmpp_2m",
+    "scheduler": "normal",
+    "width": 1536,
+    "height": 1024
+  },
+  "must_match": [
+    "long white hair",
+    "side profile with golden eye",
+    "red and black graphic field"
+  ],
+  "tag_coverage": {
+    "long white hair": ["white hair", "long hair"],
+    "side profile with golden eye": ["profile", "looking to the side", "yellow eyes"],
+    "red and black graphic field": ["red background", "black background"]
+  },
+  "uncertainties": [
+    "exact jacket cut and minor red folds",
+    "exact direction and intensity of the hair strands"
+  ]
+}

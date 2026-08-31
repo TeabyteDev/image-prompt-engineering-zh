@@ -1,0 +1,3059 @@
+{
+  "schema_version": 1,
+  "records": 43743,
+  "shards": {
+    "a0": {
+      "path": "catalogs/artists/shards/a0.jsonl",
+      "records": 1
+    },
+    "a1": {
+      "path": "catalogs/artists/shards/a1.jsonl",
+      "records": 3
+    },
+    "a2": {
+      "path": "catalogs/artists/shards/a2.jsonl",
+      "records": 2
+    },
+    "a3": {
+      "path": "catalogs/artists/shards/a3.jsonl",
+      "records": 1
+    },
+    "a4": {
+      "path": "catalogs/artists/shards/a4.jsonl",
+      "records": 2
+    },
+    "a5": {
+      "path": "catalogs/artists/shards/a5.jsonl",
+      "records": 1
+    },
+    "a8": {
+      "path": "catalogs/artists/shards/a8.jsonl",
+      "records": 1
+    },
+    "a9": {
+      "path": "catalogs/artists/shards/a9.jsonl",
+      "records": 2
+    },
+    "aa": {
+      "path": "catalogs/artists/shards/aa.jsonl",
+      "records": 36
+    },
+    "ab": {
+      "path": "catalogs/artists/shards/ab.jsonl",
+      "records": 67
+    },
+    "ac": {
+      "path": "catalogs/artists/shards/ac.jsonl",
+      "records": 39
+    },
+    "ad": {
+      "path": "catalogs/artists/shards/ad.jsonl",
+      "records": 41
+    },
+    "ae": {
+      "path": "catalogs/artists/shards/ae.jsonl",
+      "records": 27
+    },
+    "af": {
+      "path": "catalogs/artists/shards/af.jsonl",
+      "records": 17
+    },
+    "ag": {
+      "path": "catalogs/artists/shards/ag.jsonl",
+      "records": 40
+    },
+    "ah": {
+      "path": "catalogs/artists/shards/ah.jsonl",
+      "records": 29
+    },
+    "ai": {
+      "path": "catalogs/artists/shards/ai.jsonl",
+      "records": 154
+    },
+    "aj": {
+      "path": "catalogs/artists/shards/aj.jsonl",
+      "records": 34
+    },
+    "ak": {
+      "path": "catalogs/artists/shards/ak.jsonl",
+      "records": 420
+    },
+    "al": {
+      "path": "catalogs/artists/shards/al.jsonl",
+      "records": 150
+    },
+    "am": {
+      "path": "catalogs/artists/shards/am.jsonl",
+      "records": 327
+    },
+    "an": {
+      "path": "catalogs/artists/shards/an.jsonl",
+      "records": 264
+    },
+    "ao": {
+      "path": "catalogs/artists/shards/ao.jsonl",
+      "records": 229
+    },
+    "ap": {
+      "path": "catalogs/artists/shards/ap.jsonl",
+      "records": 38
+    },
+    "aq": {
+      "path": "catalogs/artists/shards/aq.jsonl",
+      "records": 15
+    },
+    "ar": {
+      "path": "catalogs/artists/shards/ar.jsonl",
+      "records": 342
+    },
+    "as": {
+      "path": "catalogs/artists/shards/as.jsonl",
+      "records": 247
+    },
+    "at": {
+      "path": "catalogs/artists/shards/at.jsonl",
+      "records": 76
+    },
+    "au": {
+      "path": "catalogs/artists/shards/au.jsonl",
+      "records": 36
+    },
+    "av": {
+      "path": "catalogs/artists/shards/av.jsonl",
+      "records": 8
+    },
+    "aw": {
+      "path": "catalogs/artists/shards/aw.jsonl",
+      "records": 33
+    },
+    "ax": {
+      "path": "catalogs/artists/shards/ax.jsonl",
+      "records": 9
+    },
+    "ay": {
+      "path": "catalogs/artists/shards/ay.jsonl",
+      "records": 126
+    },
+    "az": {
+      "path": "catalogs/artists/shards/az.jsonl",
+      "records": 117
+    },
+    "b0": {
+      "path": "catalogs/artists/shards/b0.jsonl",
+      "records": 1
+    },
+    "b1": {
+      "path": "catalogs/artists/shards/b1.jsonl",
+      "records": 2
+    },
+    "b3": {
+      "path": "catalogs/artists/shards/b3.jsonl",
+      "records": 2
+    },
+    "b6": {
+      "path": "catalogs/artists/shards/b6.jsonl",
+      "records": 1
+    },
+    "b9": {
+      "path": "catalogs/artists/shards/b9.jsonl",
+      "records": 1
+    },
+    "ba": {
+      "path": "catalogs/artists/shards/ba.jsonl",
+      "records": 285
+    },
+    "bb": {
+      "path": "catalogs/artists/shards/bb.jsonl",
+      "records": 23
+    },
+    "bc": {
+      "path": "catalogs/artists/shards/bc.jsonl",
+      "records": 3
+    },
+    "bd": {
+      "path": "catalogs/artists/shards/bd.jsonl",
+      "records": 3
+    },
+    "be": {
+      "path": "catalogs/artists/shards/be.jsonl",
+      "records": 150
+    },
+    "bf": {
+      "path": "catalogs/artists/shards/bf.jsonl",
+      "records": 2
+    },
+    "bg": {
+      "path": "catalogs/artists/shards/bg.jsonl",
+      "records": 2
+    },
+    "bh": {
+      "path": "catalogs/artists/shards/bh.jsonl",
+      "records": 1
+    },
+    "bi": {
+      "path": "catalogs/artists/shards/bi.jsonl",
+      "records": 133
+    },
+    "bk": {
+      "path": "catalogs/artists/shards/bk.jsonl",
+      "records": 6
+    },
+    "bl": {
+      "path": "catalogs/artists/shards/bl.jsonl",
+      "records": 119
+    },
+    "bm": {
+      "path": "catalogs/artists/shards/bm.jsonl",
+      "records": 4
+    },
+    "bn": {
+      "path": "catalogs/artists/shards/bn.jsonl",
+      "records": 5
+    },
+    "bo": {
+      "path": "catalogs/artists/shards/bo.jsonl",
+      "records": 177
+    },
+    "bp": {
+      "path": "catalogs/artists/shards/bp.jsonl",
+      "records": 2
+    },
+    "br": {
+      "path": "catalogs/artists/shards/br.jsonl",
+      "records": 42
+    },
+    "bs": {
+      "path": "catalogs/artists/shards/bs.jsonl",
+      "records": 9
+    },
+    "bt": {
+      "path": "catalogs/artists/shards/bt.jsonl",
+      "records": 7
+    },
+    "bu": {
+      "path": "catalogs/artists/shards/bu.jsonl",
+      "records": 125
+    },
+    "bv": {
+      "path": "catalogs/artists/shards/bv.jsonl",
+      "records": 1
+    },
+    "bw": {
+      "path": "catalogs/artists/shards/bw.jsonl",
+      "records": 4
+    },
+    "bx": {
+      "path": "catalogs/artists/shards/bx.jsonl",
+      "records": 1
+    },
+    "by": {
+      "path": "catalogs/artists/shards/by.jsonl",
+      "records": 26
+    },
+    "bz": {
+      "path": "catalogs/artists/shards/bz.jsonl",
+      "records": 3
+    },
+    "c0": {
+      "path": "catalogs/artists/shards/c0.jsonl",
+      "records": 1
+    },
+    "c1": {
+      "path": "catalogs/artists/shards/c1.jsonl",
+      "records": 2
+    },
+    "c2": {
+      "path": "catalogs/artists/shards/c2.jsonl",
+      "records": 1
+    },
+    "c3": {
+      "path": "catalogs/artists/shards/c3.jsonl",
+      "records": 1
+    },
+    "c4": {
+      "path": "catalogs/artists/shards/c4.jsonl",
+      "records": 1
+    },
+    "c5": {
+      "path": "catalogs/artists/shards/c5.jsonl",
+      "records": 1
+    },
+    "c7": {
+      "path": "catalogs/artists/shards/c7.jsonl",
+      "records": 2
+    },
+    "c8": {
+      "path": "catalogs/artists/shards/c8.jsonl",
+      "records": 1
+    },
+    "ca": {
+      "path": "catalogs/artists/shards/ca.jsonl",
+      "records": 204
+    },
+    "cb": {
+      "path": "catalogs/artists/shards/cb.jsonl",
+      "records": 7
+    },
+    "cc": {
+      "path": "catalogs/artists/shards/cc.jsonl",
+      "records": 13
+    },
+    "cd": {
+      "path": "catalogs/artists/shards/cd.jsonl",
+      "records": 2
+    },
+    "ce": {
+      "path": "catalogs/artists/shards/ce.jsonl",
+      "records": 46
+    },
+    "cg": {
+      "path": "catalogs/artists/shards/cg.jsonl",
+      "records": 3
+    },
+    "ch": {
+      "path": "catalogs/artists/shards/ch.jsonl",
+      "records": 673
+    },
+    "ci": {
+      "path": "catalogs/artists/shards/ci.jsonl",
+      "records": 67
+    },
+    "cj": {
+      "path": "catalogs/artists/shards/cj.jsonl",
+      "records": 3
+    },
+    "ck": {
+      "path": "catalogs/artists/shards/ck.jsonl",
+      "records": 4
+    },
+    "cl": {
+      "path": "catalogs/artists/shards/cl.jsonl",
+      "records": 62
+    },
+    "cn": {
+      "path": "catalogs/artists/shards/cn.jsonl",
+      "records": 3
+    },
+    "co": {
+      "path": "catalogs/artists/shards/co.jsonl",
+      "records": 227
+    },
+    "cp": {
+      "path": "catalogs/artists/shards/cp.jsonl",
+      "records": 7
+    },
+    "cq": {
+      "path": "catalogs/artists/shards/cq.jsonl",
+      "records": 3
+    },
+    "cr": {
+      "path": "catalogs/artists/shards/cr.jsonl",
+      "records": 103
+    },
+    "cs": {
+      "path": "catalogs/artists/shards/cs.jsonl",
+      "records": 6
+    },
+    "ct": {
+      "path": "catalogs/artists/shards/ct.jsonl",
+      "records": 10
+    },
+    "cu": {
+      "path": "catalogs/artists/shards/cu.jsonl",
+      "records": 47
+    },
+    "cw": {
+      "path": "catalogs/artists/shards/cw.jsonl",
+      "records": 4
+    },
+    "cy": {
+      "path": "catalogs/artists/shards/cy.jsonl",
+      "records": 41
+    },
+    "cz": {
+      "path": "catalogs/artists/shards/cz.jsonl",
+      "records": 2
+    },
+    "d0": {
+      "path": "catalogs/artists/shards/d0.jsonl",
+      "records": 1
+    },
+    "d3": {
+      "path": "catalogs/artists/shards/d3.jsonl",
+      "records": 1
+    },
+    "d4": {
+      "path": "catalogs/artists/shards/d4.jsonl",
+      "records": 1
+    },
+    "d5": {
+      "path": "catalogs/artists/shards/d5.jsonl",
+      "records": 1
+    },
+    "da": {
+      "path": "catalogs/artists/shards/da.jsonl",
+      "records": 341
+    },
+    "db": {
+      "path": "catalogs/artists/shards/db.jsonl",
+      "records": 4
+    },
+    "dc": {
+      "path": "catalogs/artists/shards/dc.jsonl",
+      "records": 8
+    },
+    "dd": {
+      "path": "catalogs/artists/shards/dd.jsonl",
+      "records": 31
+    },
+    "de": {
+      "path": "catalogs/artists/shards/de.jsonl",
+      "records": 199
+    },
+    "df": {
+      "path": "catalogs/artists/shards/df.jsonl",
+      "records": 7
+    },
+    "dg": {
+      "path": "catalogs/artists/shards/dg.jsonl",
+      "records": 1
+    },
+    "dh": {
+      "path": "catalogs/artists/shards/dh.jsonl",
+      "records": 9
+    },
+    "di": {
+      "path": "catalogs/artists/shards/di.jsonl",
+      "records": 104
+    },
+    "digit-0": {
+      "path": "catalogs/artists/shards/digit-0.jsonl",
+      "records": 58
+    },
+    "digit-1": {
+      "path": "catalogs/artists/shards/digit-1.jsonl",
+      "records": 95
+    },
+    "digit-2": {
+      "path": "catalogs/artists/shards/digit-2.jsonl",
+      "records": 78
+    },
+    "digit-3": {
+      "path": "catalogs/artists/shards/digit-3.jsonl",
+      "records": 52
+    },
+    "digit-4": {
+      "path": "catalogs/artists/shards/digit-4.jsonl",
+      "records": 48
+    },
+    "digit-5": {
+      "path": "catalogs/artists/shards/digit-5.jsonl",
+      "records": 32
+    },
+    "digit-6": {
+      "path": "catalogs/artists/shards/digit-6.jsonl",
+      "records": 23
+    },
+    "digit-7": {
+      "path": "catalogs/artists/shards/digit-7.jsonl",
+      "records": 59
+    },
+    "digit-8": {
+      "path": "catalogs/artists/shards/digit-8.jsonl",
+      "records": 32
+    },
+    "digit-9": {
+      "path": "catalogs/artists/shards/digit-9.jsonl",
+      "records": 45
+    },
+    "dj": {
+      "path": "catalogs/artists/shards/dj.jsonl",
+      "records": 8
+    },
+    "dk": {
+      "path": "catalogs/artists/shards/dk.jsonl",
+      "records": 10
+    },
+    "dl": {
+      "path": "catalogs/artists/shards/dl.jsonl",
+      "records": 9
+    },
+    "dm": {
+      "path": "catalogs/artists/shards/dm.jsonl",
+      "records": 9
+    },
+    "dn": {
+      "path": "catalogs/artists/shards/dn.jsonl",
+      "records": 3
+    },
+    "do": {
+      "path": "catalogs/artists/shards/do.jsonl",
+      "records": 281
+    },
+    "dp": {
+      "path": "catalogs/artists/shards/dp.jsonl",
+      "records": 1
+    },
+    "dq": {
+      "path": "catalogs/artists/shards/dq.jsonl",
+      "records": 1
+    },
+    "dr": {
+      "path": "catalogs/artists/shards/dr.jsonl",
+      "records": 99
+    },
+    "ds": {
+      "path": "catalogs/artists/shards/ds.jsonl",
+      "records": 5
+    },
+    "dt": {
+      "path": "catalogs/artists/shards/dt.jsonl",
+      "records": 8
+    },
+    "du": {
+      "path": "catalogs/artists/shards/du.jsonl",
+      "records": 53
+    },
+    "dv": {
+      "path": "catalogs/artists/shards/dv.jsonl",
+      "records": 2
+    },
+    "dw": {
+      "path": "catalogs/artists/shards/dw.jsonl",
+      "records": 1
+    },
+    "dx": {
+      "path": "catalogs/artists/shards/dx.jsonl",
+      "records": 1
+    },
+    "dy": {
+      "path": "catalogs/artists/shards/dy.jsonl",
+      "records": 15
+    },
+    "e1": {
+      "path": "catalogs/artists/shards/e1.jsonl",
+      "records": 2
+    },
+    "e2": {
+      "path": "catalogs/artists/shards/e2.jsonl",
+      "records": 1
+    },
+    "e6": {
+      "path": "catalogs/artists/shards/e6.jsonl",
+      "records": 1
+    },
+    "ea": {
+      "path": "catalogs/artists/shards/ea.jsonl",
+      "records": 22
+    },
+    "eb": {
+      "path": "catalogs/artists/shards/eb.jsonl",
+      "records": 47
+    },
+    "ec": {
+      "path": "catalogs/artists/shards/ec.jsonl",
+      "records": 34
+    },
+    "ed": {
+      "path": "catalogs/artists/shards/ed.jsonl",
+      "records": 46
+    },
+    "ee": {
+      "path": "catalogs/artists/shards/ee.jsonl",
+      "records": 17
+    },
+    "ef": {
+      "path": "catalogs/artists/shards/ef.jsonl",
+      "records": 14
+    },
+    "eg": {
+      "path": "catalogs/artists/shards/eg.jsonl",
+      "records": 20
+    },
+    "eh": {
+      "path": "catalogs/artists/shards/eh.jsonl",
+      "records": 9
+    },
+    "ei": {
+      "path": "catalogs/artists/shards/ei.jsonl",
+      "records": 58
+    },
+    "ej": {
+      "path": "catalogs/artists/shards/ej.jsonl",
+      "records": 3
+    },
+    "ek": {
+      "path": "catalogs/artists/shards/ek.jsonl",
+      "records": 35
+    },
+    "el": {
+      "path": "catalogs/artists/shards/el.jsonl",
+      "records": 80
+    },
+    "em": {
+      "path": "catalogs/artists/shards/em.jsonl",
+      "records": 75
+    },
+    "en": {
+      "path": "catalogs/artists/shards/en.jsonl",
+      "records": 125
+    },
+    "eo": {
+      "path": "catalogs/artists/shards/eo.jsonl",
+      "records": 11
+    },
+    "ep": {
+      "path": "catalogs/artists/shards/ep.jsonl",
+      "records": 13
+    },
+    "eq": {
+      "path": "catalogs/artists/shards/eq.jsonl",
+      "records": 3
+    },
+    "er": {
+      "path": "catalogs/artists/shards/er.jsonl",
+      "records": 96
+    },
+    "es": {
+      "path": "catalogs/artists/shards/es.jsonl",
+      "records": 31
+    },
+    "et": {
+      "path": "catalogs/artists/shards/et.jsonl",
+      "records": 35
+    },
+    "eu": {
+      "path": "catalogs/artists/shards/eu.jsonl",
+      "records": 29
+    },
+    "ev": {
+      "path": "catalogs/artists/shards/ev.jsonl",
+      "records": 37
+    },
+    "ew": {
+      "path": "catalogs/artists/shards/ew.jsonl",
+      "records": 7
+    },
+    "ex": {
+      "path": "catalogs/artists/shards/ex.jsonl",
+      "records": 19
+    },
+    "ey": {
+      "path": "catalogs/artists/shards/ey.jsonl",
+      "records": 8
+    },
+    "ez": {
+      "path": "catalogs/artists/shards/ez.jsonl",
+      "records": 10
+    },
+    "f2": {
+      "path": "catalogs/artists/shards/f2.jsonl",
+      "records": 1
+    },
+    "f4": {
+      "path": "catalogs/artists/shards/f4.jsonl",
+      "records": 1
+    },
+    "f7": {
+      "path": "catalogs/artists/shards/f7.jsonl",
+      "records": 1
+    },
+    "fa": {
+      "path": "catalogs/artists/shards/fa.jsonl",
+      "records": 81
+    },
+    "fb": {
+      "path": "catalogs/artists/shards/fb.jsonl",
+      "records": 2
+    },
+    "fc": {
+      "path": "catalogs/artists/shards/fc.jsonl",
+      "records": 5
+    },
+    "fd": {
+      "path": "catalogs/artists/shards/fd.jsonl",
+      "records": 3
+    },
+    "fe": {
+      "path": "catalogs/artists/shards/fe.jsonl",
+      "records": 81
+    },
+    "ff": {
+      "path": "catalogs/artists/shards/ff.jsonl",
+      "records": 5
+    },
+    "fg": {
+      "path": "catalogs/artists/shards/fg.jsonl",
+      "records": 1
+    },
+    "fh": {
+      "path": "catalogs/artists/shards/fh.jsonl",
+      "records": 2
+    },
+    "fi": {
+      "path": "catalogs/artists/shards/fi.jsonl",
+      "records": 59
+    },
+    "fj": {
+      "path": "catalogs/artists/shards/fj.jsonl",
+      "records": 4
+    },
+    "fk": {
+      "path": "catalogs/artists/shards/fk.jsonl",
+      "records": 4
+    },
+    "fl": {
+      "path": "catalogs/artists/shards/fl.jsonl",
+      "records": 59
+    },
+    "fm": {
+      "path": "catalogs/artists/shards/fm.jsonl",
+      "records": 2
+    },
+    "fo": {
+      "path": "catalogs/artists/shards/fo.jsonl",
+      "records": 49
+    },
+    "fp": {
+      "path": "catalogs/artists/shards/fp.jsonl",
+      "records": 6
+    },
+    "fr": {
+      "path": "catalogs/artists/shards/fr.jsonl",
+      "records": 75
+    },
+    "fs": {
+      "path": "catalogs/artists/shards/fs.jsonl",
+      "records": 2
+    },
+    "ft": {
+      "path": "catalogs/artists/shards/ft.jsonl",
+      "records": 3
+    },
+    "fu": {
+      "path": "catalogs/artists/shards/fu.jsonl",
+      "records": 506
+    },
+    "fw": {
+      "path": "catalogs/artists/shards/fw.jsonl",
+      "records": 1
+    },
+    "fy": {
+      "path": "catalogs/artists/shards/fy.jsonl",
+      "records": 6
+    },
+    "fz": {
+      "path": "catalogs/artists/shards/fz.jsonl",
+      "records": 1
+    },
+    "g0": {
+      "path": "catalogs/artists/shards/g0.jsonl",
+      "records": 2
+    },
+    "g1": {
+      "path": "catalogs/artists/shards/g1.jsonl",
+      "records": 1
+    },
+    "g3": {
+      "path": "catalogs/artists/shards/g3.jsonl",
+      "records": 1
+    },
+    "g4": {
+      "path": "catalogs/artists/shards/g4.jsonl",
+      "records": 1
+    },
+    "g5": {
+      "path": "catalogs/artists/shards/g5.jsonl",
+      "records": 1
+    },
+    "g7": {
+      "path": "catalogs/artists/shards/g7.jsonl",
+      "records": 1
+    },
+    "g9": {
+      "path": "catalogs/artists/shards/g9.jsonl",
+      "records": 1
+    },
+    "ga": {
+      "path": "catalogs/artists/shards/ga.jsonl",
+      "records": 194
+    },
+    "gb": {
+      "path": "catalogs/artists/shards/gb.jsonl",
+      "records": 3
+    },
+    "gc": {
+      "path": "catalogs/artists/shards/gc.jsonl",
+      "records": 3
+    },
+    "gd": {
+      "path": "catalogs/artists/shards/gd.jsonl",
+      "records": 6
+    },
+    "ge": {
+      "path": "catalogs/artists/shards/ge.jsonl",
+      "records": 145
+    },
+    "gf": {
+      "path": "catalogs/artists/shards/gf.jsonl",
+      "records": 1
+    },
+    "gg": {
+      "path": "catalogs/artists/shards/gg.jsonl",
+      "records": 17
+    },
+    "gh": {
+      "path": "catalogs/artists/shards/gh.jsonl",
+      "records": 12
+    },
+    "gi": {
+      "path": "catalogs/artists/shards/gi.jsonl",
+      "records": 113
+    },
+    "gj": {
+      "path": "catalogs/artists/shards/gj.jsonl",
+      "records": 1
+    },
+    "gk": {
+      "path": "catalogs/artists/shards/gk.jsonl",
+      "records": 2
+    },
+    "gl": {
+      "path": "catalogs/artists/shards/gl.jsonl",
+      "records": 26
+    },
+    "gm": {
+      "path": "catalogs/artists/shards/gm.jsonl",
+      "records": 10
+    },
+    "gn": {
+      "path": "catalogs/artists/shards/gn.jsonl",
+      "records": 8
+    },
+    "go": {
+      "path": "catalogs/artists/shards/go.jsonl",
+      "records": 235
+    },
+    "gp": {
+      "path": "catalogs/artists/shards/gp.jsonl",
+      "records": 1
+    },
+    "gr": {
+      "path": "catalogs/artists/shards/gr.jsonl",
+      "records": 94
+    },
+    "gs": {
+      "path": "catalogs/artists/shards/gs.jsonl",
+      "records": 3
+    },
+    "gt": {
+      "path": "catalogs/artists/shards/gt.jsonl",
+      "records": 7
+    },
+    "gu": {
+      "path": "catalogs/artists/shards/gu.jsonl",
+      "records": 140
+    },
+    "gw": {
+      "path": "catalogs/artists/shards/gw.jsonl",
+      "records": 5
+    },
+    "gx": {
+      "path": "catalogs/artists/shards/gx.jsonl",
+      "records": 1
+    },
+    "gy": {
+      "path": "catalogs/artists/shards/gy.jsonl",
+      "records": 44
+    },
+    "gz": {
+      "path": "catalogs/artists/shards/gz.jsonl",
+      "records": 4
+    },
+    "h0": {
+      "path": "catalogs/artists/shards/h0.jsonl",
+      "records": 1
+    },
+    "h2": {
+      "path": "catalogs/artists/shards/h2.jsonl",
+      "records": 8
+    },
+    "h3": {
+      "path": "catalogs/artists/shards/h3.jsonl",
+      "records": 1
+    },
+    "h4": {
+      "path": "catalogs/artists/shards/h4.jsonl",
+      "records": 1
+    },
+    "h7": {
+      "path": "catalogs/artists/shards/h7.jsonl",
+      "records": 1
+    },
+    "h9": {
+      "path": "catalogs/artists/shards/h9.jsonl",
+      "records": 1
+    },
+    "ha": {
+      "path": "catalogs/artists/shards/ha.jsonl",
+      "records": 1037
+    },
+    "hb": {
+      "path": "catalogs/artists/shards/hb.jsonl",
+      "records": 1
+    },
+    "hc": {
+      "path": "catalogs/artists/shards/hc.jsonl",
+      "records": 8
+    },
+    "hd": {
+      "path": "catalogs/artists/shards/hd.jsonl",
+      "records": 3
+    },
+    "he": {
+      "path": "catalogs/artists/shards/he.jsonl",
+      "records": 198
+    },
+    "hf": {
+      "path": "catalogs/artists/shards/hf.jsonl",
+      "records": 1
+    },
+    "hg": {
+      "path": "catalogs/artists/shards/hg.jsonl",
+      "records": 1
+    },
+    "hh": {
+      "path": "catalogs/artists/shards/hh.jsonl",
+      "records": 7
+    },
+    "hi": {
+      "path": "catalogs/artists/shards/hi.jsonl",
+      "records": 682
+    },
+    "hj": {
+      "path": "catalogs/artists/shards/hj.jsonl",
+      "records": 5
+    },
+    "hk": {
+      "path": "catalogs/artists/shards/hk.jsonl",
+      "records": 8
+    },
+    "hl": {
+      "path": "catalogs/artists/shards/hl.jsonl",
+      "records": 2
+    },
+    "hm": {
+      "path": "catalogs/artists/shards/hm.jsonl",
+      "records": 10
+    },
+    "hn": {
+      "path": "catalogs/artists/shards/hn.jsonl",
+      "records": 4
+    },
+    "ho": {
+      "path": "catalogs/artists/shards/ho.jsonl",
+      "records": 373
+    },
+    "hp": {
+      "path": "catalogs/artists/shards/hp.jsonl",
+      "records": 4
+    },
+    "hr": {
+      "path": "catalogs/artists/shards/hr.jsonl",
+      "records": 10
+    },
+    "hs": {
+      "path": "catalogs/artists/shards/hs.jsonl",
+      "records": 11
+    },
+    "ht": {
+      "path": "catalogs/artists/shards/ht.jsonl",
+      "records": 4
+    },
+    "hu": {
+      "path": "catalogs/artists/shards/hu.jsonl",
+      "records": 143
+    },
+    "hw": {
+      "path": "catalogs/artists/shards/hw.jsonl",
+      "records": 10
+    },
+    "hx": {
+      "path": "catalogs/artists/shards/hx.jsonl",
+      "records": 5
+    },
+    "hy": {
+      "path": "catalogs/artists/shards/hy.jsonl",
+      "records": 68
+    },
+    "hz": {
+      "path": "catalogs/artists/shards/hz.jsonl",
+      "records": 2
+    },
+    "i0": {
+      "path": "catalogs/artists/shards/i0.jsonl",
+      "records": 1
+    },
+    "i1": {
+      "path": "catalogs/artists/shards/i1.jsonl",
+      "records": 1
+    },
+    "i4": {
+      "path": "catalogs/artists/shards/i4.jsonl",
+      "records": 1
+    },
+    "ia": {
+      "path": "catalogs/artists/shards/ia.jsonl",
+      "records": 16
+    },
+    "ib": {
+      "path": "catalogs/artists/shards/ib.jsonl",
+      "records": 36
+    },
+    "ic": {
+      "path": "catalogs/artists/shards/ic.jsonl",
+      "records": 133
+    },
+    "id": {
+      "path": "catalogs/artists/shards/id.jsonl",
+      "records": 29
+    },
+    "ie": {
+      "path": "catalogs/artists/shards/ie.jsonl",
+      "records": 11
+    },
+    "if": {
+      "path": "catalogs/artists/shards/if.jsonl",
+      "records": 9
+    },
+    "ig": {
+      "path": "catalogs/artists/shards/ig.jsonl",
+      "records": 27
+    },
+    "ih": {
+      "path": "catalogs/artists/shards/ih.jsonl",
+      "records": 4
+    },
+    "ii": {
+      "path": "catalogs/artists/shards/ii.jsonl",
+      "records": 16
+    },
+    "ij": {
+      "path": "catalogs/artists/shards/ij.jsonl",
+      "records": 4
+    },
+    "ik": {
+      "path": "catalogs/artists/shards/ik.jsonl",
+      "records": 106
+    },
+    "il": {
+      "path": "catalogs/artists/shards/il.jsonl",
+      "records": 26
+    },
+    "im": {
+      "path": "catalogs/artists/shards/im.jsonl",
+      "records": 60
+    },
+    "in": {
+      "path": "catalogs/artists/shards/in.jsonl",
+      "records": 237
+    },
+    "io": {
+      "path": "catalogs/artists/shards/io.jsonl",
+      "records": 20
+    },
+    "ip": {
+      "path": "catalogs/artists/shards/ip.jsonl",
+      "records": 8
+    },
+    "iq": {
+      "path": "catalogs/artists/shards/iq.jsonl",
+      "records": 2
+    },
+    "ir": {
+      "path": "catalogs/artists/shards/ir.jsonl",
+      "records": 79
+    },
+    "is": {
+      "path": "catalogs/artists/shards/is.jsonl",
+      "records": 155
+    },
+    "it": {
+      "path": "catalogs/artists/shards/it.jsonl",
+      "records": 129
+    },
+    "iu": {
+      "path": "catalogs/artists/shards/iu.jsonl",
+      "records": 8
+    },
+    "iv": {
+      "path": "catalogs/artists/shards/iv.jsonl",
+      "records": 16
+    },
+    "iw": {
+      "path": "catalogs/artists/shards/iw.jsonl",
+      "records": 51
+    },
+    "ix": {
+      "path": "catalogs/artists/shards/ix.jsonl",
+      "records": 6
+    },
+    "iy": {
+      "path": "catalogs/artists/shards/iy.jsonl",
+      "records": 10
+    },
+    "iz": {
+      "path": "catalogs/artists/shards/iz.jsonl",
+      "records": 64
+    },
+    "j2": {
+      "path": "catalogs/artists/shards/j2.jsonl",
+      "records": 1
+    },
+    "j7": {
+      "path": "catalogs/artists/shards/j7.jsonl",
+      "records": 1
+    },
+    "ja": {
+      "path": "catalogs/artists/shards/ja.jsonl",
+      "records": 126
+    },
+    "jb": {
+      "path": "catalogs/artists/shards/jb.jsonl",
+      "records": 3
+    },
+    "jc": {
+      "path": "catalogs/artists/shards/jc.jsonl",
+      "records": 7
+    },
+    "jd": {
+      "path": "catalogs/artists/shards/jd.jsonl",
+      "records": 6
+    },
+    "je": {
+      "path": "catalogs/artists/shards/je.jsonl",
+      "records": 69
+    },
+    "jf": {
+      "path": "catalogs/artists/shards/jf.jsonl",
+      "records": 2
+    },
+    "jg": {
+      "path": "catalogs/artists/shards/jg.jsonl",
+      "records": 2
+    },
+    "jh": {
+      "path": "catalogs/artists/shards/jh.jsonl",
+      "records": 10
+    },
+    "ji": {
+      "path": "catalogs/artists/shards/ji.jsonl",
+      "records": 184
+    },
+    "jj": {
+      "path": "catalogs/artists/shards/jj.jsonl",
+      "records": 16
+    },
+    "jk": {
+      "path": "catalogs/artists/shards/jk.jsonl",
+      "records": 5
+    },
+    "jl": {
+      "path": "catalogs/artists/shards/jl.jsonl",
+      "records": 2
+    },
+    "jm": {
+      "path": "catalogs/artists/shards/jm.jsonl",
+      "records": 7
+    },
+    "jn": {
+      "path": "catalogs/artists/shards/jn.jsonl",
+      "records": 8
+    },
+    "jo": {
+      "path": "catalogs/artists/shards/jo.jsonl",
+      "records": 116
+    },
+    "jp": {
+      "path": "catalogs/artists/shards/jp.jsonl",
+      "records": 2
+    },
+    "jq": {
+      "path": "catalogs/artists/shards/jq.jsonl",
+      "records": 2
+    },
+    "jr": {
+      "path": "catalogs/artists/shards/jr.jsonl",
+      "records": 4
+    },
+    "js": {
+      "path": "catalogs/artists/shards/js.jsonl",
+      "records": 3
+    },
+    "jt": {
+      "path": "catalogs/artists/shards/jt.jsonl",
+      "records": 4
+    },
+    "ju": {
+      "path": "catalogs/artists/shards/ju.jsonl",
+      "records": 119
+    },
+    "jv": {
+      "path": "catalogs/artists/shards/jv.jsonl",
+      "records": 1
+    },
+    "jw": {
+      "path": "catalogs/artists/shards/jw.jsonl",
+      "records": 2
+    },
+    "jx": {
+      "path": "catalogs/artists/shards/jx.jsonl",
+      "records": 1
+    },
+    "jy": {
+      "path": "catalogs/artists/shards/jy.jsonl",
+      "records": 18
+    },
+    "k0": {
+      "path": "catalogs/artists/shards/k0.jsonl",
+      "records": 8
+    },
+    "k1": {
+      "path": "catalogs/artists/shards/k1.jsonl",
+      "records": 4
+    },
+    "k2": {
+      "path": "catalogs/artists/shards/k2.jsonl",
+      "records": 6
+    },
+    "k3": {
+      "path": "catalogs/artists/shards/k3.jsonl",
+      "records": 4
+    },
+    "k4": {
+      "path": "catalogs/artists/shards/k4.jsonl",
+      "records": 1
+    },
+    "k5": {
+      "path": "catalogs/artists/shards/k5.jsonl",
+      "records": 1
+    },
+    "k6": {
+      "path": "catalogs/artists/shards/k6.jsonl",
+      "records": 1
+    },
+    "k7": {
+      "path": "catalogs/artists/shards/k7.jsonl",
+      "records": 2
+    },
+    "k_": {
+      "path": "catalogs/artists/shards/k_.jsonl",
+      "records": 1
+    },
+    "ka": {
+      "path": "catalogs/artists/shards/ka.jsonl",
+      "records": 1457
+    },
+    "kb": {
+      "path": "catalogs/artists/shards/kb.jsonl",
+      "records": 2
+    },
+    "kc": {
+      "path": "catalogs/artists/shards/kc.jsonl",
+      "records": 7
+    },
+    "kd": {
+      "path": "catalogs/artists/shards/kd.jsonl",
+      "records": 4
+    },
+    "ke": {
+      "path": "catalogs/artists/shards/ke.jsonl",
+      "records": 251
+    },
+    "kf": {
+      "path": "catalogs/artists/shards/kf.jsonl",
+      "records": 1
+    },
+    "kg": {
+      "path": "catalogs/artists/shards/kg.jsonl",
+      "records": 8
+    },
+    "kh": {
+      "path": "catalogs/artists/shards/kh.jsonl",
+      "records": 20
+    },
+    "ki": {
+      "path": "catalogs/artists/shards/ki.jsonl",
+      "records": 717
+    },
+    "kj": {
+      "path": "catalogs/artists/shards/kj.jsonl",
+      "records": 6
+    },
+    "kk": {
+      "path": "catalogs/artists/shards/kk.jsonl",
+      "records": 31
+    },
+    "kl": {
+      "path": "catalogs/artists/shards/kl.jsonl",
+      "records": 16
+    },
+    "km": {
+      "path": "catalogs/artists/shards/km.jsonl",
+      "records": 17
+    },
+    "kn": {
+      "path": "catalogs/artists/shards/kn.jsonl",
+      "records": 24
+    },
+    "ko": {
+      "path": "catalogs/artists/shards/ko.jsonl",
+      "records": 797
+    },
+    "kp": {
+      "path": "catalogs/artists/shards/kp.jsonl",
+      "records": 4
+    },
+    "kr": {
+      "path": "catalogs/artists/shards/kr.jsonl",
+      "records": 34
+    },
+    "ks": {
+      "path": "catalogs/artists/shards/ks.jsonl",
+      "records": 11
+    },
+    "kt": {
+      "path": "catalogs/artists/shards/kt.jsonl",
+      "records": 18
+    },
+    "ku": {
+      "path": "catalogs/artists/shards/ku.jsonl",
+      "records": 804
+    },
+    "kv": {
+      "path": "catalogs/artists/shards/kv.jsonl",
+      "records": 3
+    },
+    "kw": {
+      "path": "catalogs/artists/shards/kw.jsonl",
+      "records": 6
+    },
+    "ky": {
+      "path": "catalogs/artists/shards/ky.jsonl",
+      "records": 151
+    },
+    "kz": {
+      "path": "catalogs/artists/shards/kz.jsonl",
+      "records": 9
+    },
+    "l0": {
+      "path": "catalogs/artists/shards/l0.jsonl",
+      "records": 1
+    },
+    "l1": {
+      "path": "catalogs/artists/shards/l1.jsonl",
+      "records": 1
+    },
+    "l3": {
+      "path": "catalogs/artists/shards/l3.jsonl",
+      "records": 1
+    },
+    "l4": {
+      "path": "catalogs/artists/shards/l4.jsonl",
+      "records": 2
+    },
+    "l9": {
+      "path": "catalogs/artists/shards/l9.jsonl",
+      "records": 1
+    },
+    "la": {
+      "path": "catalogs/artists/shards/la.jsonl",
+      "records": 161
+    },
+    "lb": {
+      "path": "catalogs/artists/shards/lb.jsonl",
+      "records": 2
+    },
+    "lc": {
+      "path": "catalogs/artists/shards/lc.jsonl",
+      "records": 7
+    },
+    "ld": {
+      "path": "catalogs/artists/shards/ld.jsonl",
+      "records": 7
+    },
+    "le": {
+      "path": "catalogs/artists/shards/le.jsonl",
+      "records": 180
+    },
+    "lf": {
+      "path": "catalogs/artists/shards/lf.jsonl",
+      "records": 2
+    },
+    "lh": {
+      "path": "catalogs/artists/shards/lh.jsonl",
+      "records": 3
+    },
+    "li": {
+      "path": "catalogs/artists/shards/li.jsonl",
+      "records": 244
+    },
+    "lj": {
+      "path": "catalogs/artists/shards/lj.jsonl",
+      "records": 2
+    },
+    "lk": {
+      "path": "catalogs/artists/shards/lk.jsonl",
+      "records": 8
+    },
+    "ll": {
+      "path": "catalogs/artists/shards/ll.jsonl",
+      "records": 16
+    },
+    "lm": {
+      "path": "catalogs/artists/shards/lm.jsonl",
+      "records": 7
+    },
+    "ln": {
+      "path": "catalogs/artists/shards/ln.jsonl",
+      "records": 2
+    },
+    "lo": {
+      "path": "catalogs/artists/shards/lo.jsonl",
+      "records": 121
+    },
+    "lp": {
+      "path": "catalogs/artists/shards/lp.jsonl",
+      "records": 4
+    },
+    "lq": {
+      "path": "catalogs/artists/shards/lq.jsonl",
+      "records": 2
+    },
+    "lr": {
+      "path": "catalogs/artists/shards/lr.jsonl",
+      "records": 8
+    },
+    "ls": {
+      "path": "catalogs/artists/shards/ls.jsonl",
+      "records": 8
+    },
+    "lt": {
+      "path": "catalogs/artists/shards/lt.jsonl",
+      "records": 6
+    },
+    "lu": {
+      "path": "catalogs/artists/shards/lu.jsonl",
+      "records": 145
+    },
+    "lv": {
+      "path": "catalogs/artists/shards/lv.jsonl",
+      "records": 11
+    },
+    "lw": {
+      "path": "catalogs/artists/shards/lw.jsonl",
+      "records": 4
+    },
+    "lx": {
+      "path": "catalogs/artists/shards/lx.jsonl",
+      "records": 2
+    },
+    "ly": {
+      "path": "catalogs/artists/shards/ly.jsonl",
+      "records": 30
+    },
+    "lz": {
+      "path": "catalogs/artists/shards/lz.jsonl",
+      "records": 2
+    },
+    "m0": {
+      "path": "catalogs/artists/shards/m0.jsonl",
+      "records": 4
+    },
+    "m1": {
+      "path": "catalogs/artists/shards/m1.jsonl",
+      "records": 5
+    },
+    "m2": {
+      "path": "catalogs/artists/shards/m2.jsonl",
+      "records": 3
+    },
+    "m3": {
+      "path": "catalogs/artists/shards/m3.jsonl",
+      "records": 2
+    },
+    "m4": {
+      "path": "catalogs/artists/shards/m4.jsonl",
+      "records": 2
+    },
+    "m7": {
+      "path": "catalogs/artists/shards/m7.jsonl",
+      "records": 2
+    },
+    "m9": {
+      "path": "catalogs/artists/shards/m9.jsonl",
+      "records": 1
+    },
+    "ma": {
+      "path": "catalogs/artists/shards/ma.jsonl",
+      "records": 1236
+    },
+    "mb": {
+      "path": "catalogs/artists/shards/mb.jsonl",
+      "records": 2
+    },
+    "mc": {
+      "path": "catalogs/artists/shards/mc.jsonl",
+      "records": 17
+    },
+    "md": {
+      "path": "catalogs/artists/shards/md.jsonl",
+      "records": 5
+    },
+    "me": {
+      "path": "catalogs/artists/shards/me.jsonl",
+      "records": 394
+    },
+    "mf": {
+      "path": "catalogs/artists/shards/mf.jsonl",
+      "records": 2
+    },
+    "mg": {
+      "path": "catalogs/artists/shards/mg.jsonl",
+      "records": 17
+    },
+    "mh": {
+      "path": "catalogs/artists/shards/mh.jsonl",
+      "records": 5
+    },
+    "mi": {
+      "path": "catalogs/artists/shards/mi.jsonl",
+      "records": 1267
+    },
+    "mj": {
+      "path": "catalogs/artists/shards/mj.jsonl",
+      "records": 5
+    },
+    "mk": {
+      "path": "catalogs/artists/shards/mk.jsonl",
+      "records": 15
+    },
+    "ml": {
+      "path": "catalogs/artists/shards/ml.jsonl",
+      "records": 2
+    },
+    "mm": {
+      "path": "catalogs/artists/shards/mm.jsonl",
+      "records": 34
+    },
+    "mn": {
+      "path": "catalogs/artists/shards/mn.jsonl",
+      "records": 7
+    },
+    "mo": {
+      "path": "catalogs/artists/shards/mo.jsonl",
+      "records": 854
+    },
+    "mp": {
+      "path": "catalogs/artists/shards/mp.jsonl",
+      "records": 5
+    },
+    "mq": {
+      "path": "catalogs/artists/shards/mq.jsonl",
+      "records": 1
+    },
+    "mr": {
+      "path": "catalogs/artists/shards/mr.jsonl",
+      "records": 36
+    },
+    "ms": {
+      "path": "catalogs/artists/shards/ms.jsonl",
+      "records": 7
+    },
+    "mt": {
+      "path": "catalogs/artists/shards/mt.jsonl",
+      "records": 11
+    },
+    "mu": {
+      "path": "catalogs/artists/shards/mu.jsonl",
+      "records": 360
+    },
+    "mv": {
+      "path": "catalogs/artists/shards/mv.jsonl",
+      "records": 1
+    },
+    "mw": {
+      "path": "catalogs/artists/shards/mw.jsonl",
+      "records": 2
+    },
+    "mx": {
+      "path": "catalogs/artists/shards/mx.jsonl",
+      "records": 8
+    },
+    "my": {
+      "path": "catalogs/artists/shards/my.jsonl",
+      "records": 73
+    },
+    "mz": {
+      "path": "catalogs/artists/shards/mz.jsonl",
+      "records": 5
+    },
+    "n0": {
+      "path": "catalogs/artists/shards/n0.jsonl",
+      "records": 4
+    },
+    "n1": {
+      "path": "catalogs/artists/shards/n1.jsonl",
+      "records": 1
+    },
+    "n2": {
+      "path": "catalogs/artists/shards/n2.jsonl",
+      "records": 2
+    },
+    "n3": {
+      "path": "catalogs/artists/shards/n3.jsonl",
+      "records": 2
+    },
+    "n4": {
+      "path": "catalogs/artists/shards/n4.jsonl",
+      "records": 5
+    },
+    "n5": {
+      "path": "catalogs/artists/shards/n5.jsonl",
+      "records": 1
+    },
+    "n7": {
+      "path": "catalogs/artists/shards/n7.jsonl",
+      "records": 1
+    },
+    "n9": {
+      "path": "catalogs/artists/shards/n9.jsonl",
+      "records": 1
+    },
+    "na": {
+      "path": "catalogs/artists/shards/na.jsonl",
+      "records": 1001
+    },
+    "nb": {
+      "path": "catalogs/artists/shards/nb.jsonl",
+      "records": 7
+    },
+    "nc": {
+      "path": "catalogs/artists/shards/nc.jsonl",
+      "records": 4
+    },
+    "nd": {
+      "path": "catalogs/artists/shards/nd.jsonl",
+      "records": 5
+    },
+    "ne": {
+      "path": "catalogs/artists/shards/ne.jsonl",
+      "records": 446
+    },
+    "ng": {
+      "path": "catalogs/artists/shards/ng.jsonl",
+      "records": 17
+    },
+    "nh": {
+      "path": "catalogs/artists/shards/nh.jsonl",
+      "records": 4
+    },
+    "ni": {
+      "path": "catalogs/artists/shards/ni.jsonl",
+      "records": 447
+    },
+    "nj": {
+      "path": "catalogs/artists/shards/nj.jsonl",
+      "records": 2
+    },
+    "nk": {
+      "path": "catalogs/artists/shards/nk.jsonl",
+      "records": 4
+    },
+    "nl": {
+      "path": "catalogs/artists/shards/nl.jsonl",
+      "records": 2
+    },
+    "nm": {
+      "path": "catalogs/artists/shards/nm.jsonl",
+      "records": 12
+    },
+    "nn": {
+      "path": "catalogs/artists/shards/nn.jsonl",
+      "records": 18
+    },
+    "no": {
+      "path": "catalogs/artists/shards/no.jsonl",
+      "records": 419
+    },
+    "np": {
+      "path": "catalogs/artists/shards/np.jsonl",
+      "records": 7
+    },
+    "nq": {
+      "path": "catalogs/artists/shards/nq.jsonl",
+      "records": 1
+    },
+    "nr": {
+      "path": "catalogs/artists/shards/nr.jsonl",
+      "records": 6
+    },
+    "ns": {
+      "path": "catalogs/artists/shards/ns.jsonl",
+      "records": 16
+    },
+    "nt": {
+      "path": "catalogs/artists/shards/nt.jsonl",
+      "records": 7
+    },
+    "nu": {
+      "path": "catalogs/artists/shards/nu.jsonl",
+      "records": 127
+    },
+    "nv": {
+      "path": "catalogs/artists/shards/nv.jsonl",
+      "records": 1
+    },
+    "nw": {
+      "path": "catalogs/artists/shards/nw.jsonl",
+      "records": 1
+    },
+    "ny": {
+      "path": "catalogs/artists/shards/ny.jsonl",
+      "records": 117
+    },
+    "nz": {
+      "path": "catalogs/artists/shards/nz.jsonl",
+      "records": 2
+    },
+    "o0": {
+      "path": "catalogs/artists/shards/o0.jsonl",
+      "records": 1
+    },
+    "o1": {
+      "path": "catalogs/artists/shards/o1.jsonl",
+      "records": 1
+    },
+    "o2": {
+      "path": "catalogs/artists/shards/o2.jsonl",
+      "records": 3
+    },
+    "o6": {
+      "path": "catalogs/artists/shards/o6.jsonl",
+      "records": 1
+    },
+    "oa": {
+      "path": "catalogs/artists/shards/oa.jsonl",
+      "records": 3
+    },
+    "ob": {
+      "path": "catalogs/artists/shards/ob.jsonl",
+      "records": 26
+    },
+    "oc": {
+      "path": "catalogs/artists/shards/oc.jsonl",
+      "records": 29
+    },
+    "od": {
+      "path": "catalogs/artists/shards/od.jsonl",
+      "records": 39
+    },
+    "oe": {
+      "path": "catalogs/artists/shards/oe.jsonl",
+      "records": 14
+    },
+    "of": {
+      "path": "catalogs/artists/shards/of.jsonl",
+      "records": 4
+    },
+    "og": {
+      "path": "catalogs/artists/shards/og.jsonl",
+      "records": 46
+    },
+    "oh": {
+      "path": "catalogs/artists/shards/oh.jsonl",
+      "records": 52
+    },
+    "oi": {
+      "path": "catalogs/artists/shards/oi.jsonl",
+      "records": 24
+    },
+    "oj": {
+      "path": "catalogs/artists/shards/oj.jsonl",
+      "records": 10
+    },
+    "ok": {
+      "path": "catalogs/artists/shards/ok.jsonl",
+      "records": 148
+    },
+    "ol": {
+      "path": "catalogs/artists/shards/ol.jsonl",
+      "records": 24
+    },
+    "om": {
+      "path": "catalogs/artists/shards/om.jsonl",
+      "records": 73
+    },
+    "on": {
+      "path": "catalogs/artists/shards/on.jsonl",
+      "records": 124
+    },
+    "oo": {
+      "path": "catalogs/artists/shards/oo.jsonl",
+      "records": 109
+    },
+    "op": {
+      "path": "catalogs/artists/shards/op.jsonl",
+      "records": 18
+    },
+    "or": {
+      "path": "catalogs/artists/shards/or.jsonl",
+      "records": 111
+    },
+    "os": {
+      "path": "catalogs/artists/shards/os.jsonl",
+      "records": 86
+    },
+    "ot": {
+      "path": "catalogs/artists/shards/ot.jsonl",
+      "records": 80
+    },
+    "ou": {
+      "path": "catalogs/artists/shards/ou.jsonl",
+      "records": 43
+    },
+    "ov": {
+      "path": "catalogs/artists/shards/ov.jsonl",
+      "records": 6
+    },
+    "ow": {
+      "path": "catalogs/artists/shards/ow.jsonl",
+      "records": 13
+    },
+    "ox": {
+      "path": "catalogs/artists/shards/ox.jsonl",
+      "records": 8
+    },
+    "oy": {
+      "path": "catalogs/artists/shards/oy.jsonl",
+      "records": 32
+    },
+    "oz": {
+      "path": "catalogs/artists/shards/oz.jsonl",
+      "records": 23
+    },
+    "p0": {
+      "path": "catalogs/artists/shards/p0.jsonl",
+      "records": 5
+    },
+    "p1": {
+      "path": "catalogs/artists/shards/p1.jsonl",
+      "records": 3
+    },
+    "p2": {
+      "path": "catalogs/artists/shards/p2.jsonl",
+      "records": 1
+    },
+    "p3": {
+      "path": "catalogs/artists/shards/p3.jsonl",
+      "records": 1
+    },
+    "p4": {
+      "path": "catalogs/artists/shards/p4.jsonl",
+      "records": 1
+    },
+    "p7": {
+      "path": "catalogs/artists/shards/p7.jsonl",
+      "records": 1
+    },
+    "p9": {
+      "path": "catalogs/artists/shards/p9.jsonl",
+      "records": 2
+    },
+    "pa": {
+      "path": "catalogs/artists/shards/pa.jsonl",
+      "records": 233
+    },
+    "pc": {
+      "path": "catalogs/artists/shards/pc.jsonl",
+      "records": 6
+    },
+    "pd": {
+      "path": "catalogs/artists/shards/pd.jsonl",
+      "records": 3
+    },
+    "pe": {
+      "path": "catalogs/artists/shards/pe.jsonl",
+      "records": 166
+    },
+    "pf": {
+      "path": "catalogs/artists/shards/pf.jsonl",
+      "records": 3
+    },
+    "pg": {
+      "path": "catalogs/artists/shards/pg.jsonl",
+      "records": 4
+    },
+    "ph": {
+      "path": "catalogs/artists/shards/ph.jsonl",
+      "records": 27
+    },
+    "pi": {
+      "path": "catalogs/artists/shards/pi.jsonl",
+      "records": 216
+    },
+    "pj": {
+      "path": "catalogs/artists/shards/pj.jsonl",
+      "records": 4
+    },
+    "pk": {
+      "path": "catalogs/artists/shards/pk.jsonl",
+      "records": 8
+    },
+    "pl": {
+      "path": "catalogs/artists/shards/pl.jsonl",
+      "records": 43
+    },
+    "pm": {
+      "path": "catalogs/artists/shards/pm.jsonl",
+      "records": 5
+    },
+    "pn": {
+      "path": "catalogs/artists/shards/pn.jsonl",
+      "records": 11
+    },
+    "po": {
+      "path": "catalogs/artists/shards/po.jsonl",
+      "records": 304
+    },
+    "pp": {
+      "path": "catalogs/artists/shards/pp.jsonl",
+      "records": 19
+    },
+    "pr": {
+      "path": "catalogs/artists/shards/pr.jsonl",
+      "records": 49
+    },
+    "ps": {
+      "path": "catalogs/artists/shards/ps.jsonl",
+      "records": 13
+    },
+    "pt": {
+      "path": "catalogs/artists/shards/pt.jsonl",
+      "records": 4
+    },
+    "pu": {
+      "path": "catalogs/artists/shards/pu.jsonl",
+      "records": 117
+    },
+    "pv": {
+      "path": "catalogs/artists/shards/pv.jsonl",
+      "records": 1
+    },
+    "px": {
+      "path": "catalogs/artists/shards/px.jsonl",
+      "records": 1
+    },
+    "py": {
+      "path": "catalogs/artists/shards/py.jsonl",
+      "records": 18
+    },
+    "pz": {
+      "path": "catalogs/artists/shards/pz.jsonl",
+      "records": 2
+    },
+    "q1": {
+      "path": "catalogs/artists/shards/q1.jsonl",
+      "records": 1
+    },
+    "q9": {
+      "path": "catalogs/artists/shards/q9.jsonl",
+      "records": 1
+    },
+    "qa": {
+      "path": "catalogs/artists/shards/qa.jsonl",
+      "records": 3
+    },
+    "qb": {
+      "path": "catalogs/artists/shards/qb.jsonl",
+      "records": 4
+    },
+    "qc": {
+      "path": "catalogs/artists/shards/qc.jsonl",
+      "records": 2
+    },
+    "qe": {
+      "path": "catalogs/artists/shards/qe.jsonl",
+      "records": 2
+    },
+    "qg": {
+      "path": "catalogs/artists/shards/qg.jsonl",
+      "records": 2
+    },
+    "qh": {
+      "path": "catalogs/artists/shards/qh.jsonl",
+      "records": 1
+    },
+    "qi": {
+      "path": "catalogs/artists/shards/qi.jsonl",
+      "records": 72
+    },
+    "qj": {
+      "path": "catalogs/artists/shards/qj.jsonl",
+      "records": 1
+    },
+    "qk": {
+      "path": "catalogs/artists/shards/qk.jsonl",
+      "records": 2
+    },
+    "ql": {
+      "path": "catalogs/artists/shards/ql.jsonl",
+      "records": 1
+    },
+    "qm": {
+      "path": "catalogs/artists/shards/qm.jsonl",
+      "records": 5
+    },
+    "qn": {
+      "path": "catalogs/artists/shards/qn.jsonl",
+      "records": 2
+    },
+    "qo": {
+      "path": "catalogs/artists/shards/qo.jsonl",
+      "records": 7
+    },
+    "qp": {
+      "path": "catalogs/artists/shards/qp.jsonl",
+      "records": 1
+    },
+    "qq": {
+      "path": "catalogs/artists/shards/qq.jsonl",
+      "records": 4
+    },
+    "qr": {
+      "path": "catalogs/artists/shards/qr.jsonl",
+      "records": 1
+    },
+    "qs": {
+      "path": "catalogs/artists/shards/qs.jsonl",
+      "records": 1
+    },
+    "qt": {
+      "path": "catalogs/artists/shards/qt.jsonl",
+      "records": 6
+    },
+    "qu": {
+      "path": "catalogs/artists/shards/qu.jsonl",
+      "records": 33
+    },
+    "qv": {
+      "path": "catalogs/artists/shards/qv.jsonl",
+      "records": 1
+    },
+    "qw": {
+      "path": "catalogs/artists/shards/qw.jsonl",
+      "records": 4
+    },
+    "qx": {
+      "path": "catalogs/artists/shards/qx.jsonl",
+      "records": 1
+    },
+    "qy": {
+      "path": "catalogs/artists/shards/qy.jsonl",
+      "records": 3
+    },
+    "r0": {
+      "path": "catalogs/artists/shards/r0.jsonl",
+      "records": 1
+    },
+    "r1": {
+      "path": "catalogs/artists/shards/r1.jsonl",
+      "records": 4
+    },
+    "r2": {
+      "path": "catalogs/artists/shards/r2.jsonl",
+      "records": 1
+    },
+    "r3": {
+      "path": "catalogs/artists/shards/r3.jsonl",
+      "records": 2
+    },
+    "ra": {
+      "path": "catalogs/artists/shards/ra.jsonl",
+      "records": 371
+    },
+    "rb": {
+      "path": "catalogs/artists/shards/rb.jsonl",
+      "records": 4
+    },
+    "rc": {
+      "path": "catalogs/artists/shards/rc.jsonl",
+      "records": 5
+    },
+    "re": {
+      "path": "catalogs/artists/shards/re.jsonl",
+      "records": 349
+    },
+    "rf": {
+      "path": "catalogs/artists/shards/rf.jsonl",
+      "records": 1
+    },
+    "rg": {
+      "path": "catalogs/artists/shards/rg.jsonl",
+      "records": 5
+    },
+    "rh": {
+      "path": "catalogs/artists/shards/rh.jsonl",
+      "records": 13
+    },
+    "ri": {
+      "path": "catalogs/artists/shards/ri.jsonl",
+      "records": 345
+    },
+    "rj": {
+      "path": "catalogs/artists/shards/rj.jsonl",
+      "records": 2
+    },
+    "rk": {
+      "path": "catalogs/artists/shards/rk.jsonl",
+      "records": 11
+    },
+    "rl": {
+      "path": "catalogs/artists/shards/rl.jsonl",
+      "records": 5
+    },
+    "rm": {
+      "path": "catalogs/artists/shards/rm.jsonl",
+      "records": 1
+    },
+    "rn": {
+      "path": "catalogs/artists/shards/rn.jsonl",
+      "records": 9
+    },
+    "ro": {
+      "path": "catalogs/artists/shards/ro.jsonl",
+      "records": 277
+    },
+    "rp": {
+      "path": "catalogs/artists/shards/rp.jsonl",
+      "records": 2
+    },
+    "rq": {
+      "path": "catalogs/artists/shards/rq.jsonl",
+      "records": 1
+    },
+    "rr": {
+      "path": "catalogs/artists/shards/rr.jsonl",
+      "records": 10
+    },
+    "rs": {
+      "path": "catalogs/artists/shards/rs.jsonl",
+      "records": 4
+    },
+    "rt": {
+      "path": "catalogs/artists/shards/rt.jsonl",
+      "records": 3
+    },
+    "ru": {
+      "path": "catalogs/artists/shards/ru.jsonl",
+      "records": 171
+    },
+    "rw": {
+      "path": "catalogs/artists/shards/rw.jsonl",
+      "records": 2
+    },
+    "rx": {
+      "path": "catalogs/artists/shards/rx.jsonl",
+      "records": 3
+    },
+    "ry": {
+      "path": "catalogs/artists/shards/ry.jsonl",
+      "records": 167
+    },
+    "rz": {
+      "path": "catalogs/artists/shards/rz.jsonl",
+      "records": 1
+    },
+    "s0": {
+      "path": "catalogs/artists/shards/s0.jsonl",
+      "records": 3
+    },
+    "s1": {
+      "path": "catalogs/artists/shards/s1.jsonl",
+      "records": 3
+    },
+    "s4": {
+      "path": "catalogs/artists/shards/s4.jsonl",
+      "records": 2
+    },
+    "s5": {
+      "path": "catalogs/artists/shards/s5.jsonl",
+      "records": 1
+    },
+    "s7": {
+      "path": "catalogs/artists/shards/s7.jsonl",
+      "records": 1
+    },
+    "sa": {
+      "path": "catalogs/artists/shards/sa.jsonl",
+      "records": 1127
+    },
+    "sb": {
+      "path": "catalogs/artists/shards/sb.jsonl",
+      "records": 12
+    },
+    "sc": {
+      "path": "catalogs/artists/shards/sc.jsonl",
+      "records": 40
+    },
+    "sd": {
+      "path": "catalogs/artists/shards/sd.jsonl",
+      "records": 7
+    },
+    "se": {
+      "path": "catalogs/artists/shards/se.jsonl",
+      "records": 366
+    },
+    "sf": {
+      "path": "catalogs/artists/shards/sf.jsonl",
+      "records": 3
+    },
+    "sg": {
+      "path": "catalogs/artists/shards/sg.jsonl",
+      "records": 16
+    },
+    "sh": {
+      "path": "catalogs/artists/shards/sh.jsonl",
+      "records": 1305
+    },
+    "si": {
+      "path": "catalogs/artists/shards/si.jsonl",
+      "records": 255
+    },
+    "sj": {
+      "path": "catalogs/artists/shards/sj.jsonl",
+      "records": 2
+    },
+    "sk": {
+      "path": "catalogs/artists/shards/sk.jsonl",
+      "records": 54
+    },
+    "sl": {
+      "path": "catalogs/artists/shards/sl.jsonl",
+      "records": 29
+    },
+    "sm": {
+      "path": "catalogs/artists/shards/sm.jsonl",
+      "records": 35
+    },
+    "sn": {
+      "path": "catalogs/artists/shards/sn.jsonl",
+      "records": 33
+    },
+    "so": {
+      "path": "catalogs/artists/shards/so.jsonl",
+      "records": 341
+    },
+    "sp": {
+      "path": "catalogs/artists/shards/sp.jsonl",
+      "records": 76
+    },
+    "sq": {
+      "path": "catalogs/artists/shards/sq.jsonl",
+      "records": 10
+    },
+    "sr": {
+      "path": "catalogs/artists/shards/sr.jsonl",
+      "records": 15
+    },
+    "ss": {
+      "path": "catalogs/artists/shards/ss.jsonl",
+      "records": 24
+    },
+    "st": {
+      "path": "catalogs/artists/shards/st.jsonl",
+      "records": 118
+    },
+    "su": {
+      "path": "catalogs/artists/shards/su.jsonl",
+      "records": 602
+    },
+    "sv": {
+      "path": "catalogs/artists/shards/sv.jsonl",
+      "records": 3
+    },
+    "sw": {
+      "path": "catalogs/artists/shards/sw.jsonl",
+      "records": 20
+    },
+    "sx": {
+      "path": "catalogs/artists/shards/sx.jsonl",
+      "records": 2
+    },
+    "sy": {
+      "path": "catalogs/artists/shards/sy.jsonl",
+      "records": 58
+    },
+    "sz": {
+      "path": "catalogs/artists/shards/sz.jsonl",
+      "records": 12
+    },
+    "t0": {
+      "path": "catalogs/artists/shards/t0.jsonl",
+      "records": 2
+    },
+    "t1": {
+      "path": "catalogs/artists/shards/t1.jsonl",
+      "records": 2
+    },
+    "t2": {
+      "path": "catalogs/artists/shards/t2.jsonl",
+      "records": 2
+    },
+    "t3": {
+      "path": "catalogs/artists/shards/t3.jsonl",
+      "records": 2
+    },
+    "t4": {
+      "path": "catalogs/artists/shards/t4.jsonl",
+      "records": 1
+    },
+    "t7": {
+      "path": "catalogs/artists/shards/t7.jsonl",
+      "records": 1
+    },
+    "ta": {
+      "path": "catalogs/artists/shards/ta.jsonl",
+      "records": 953
+    },
+    "tb": {
+      "path": "catalogs/artists/shards/tb.jsonl",
+      "records": 4
+    },
+    "tc": {
+      "path": "catalogs/artists/shards/tc.jsonl",
+      "records": 1
+    },
+    "td": {
+      "path": "catalogs/artists/shards/td.jsonl",
+      "records": 6
+    },
+    "te": {
+      "path": "catalogs/artists/shards/te.jsonl",
+      "records": 319
+    },
+    "tf": {
+      "path": "catalogs/artists/shards/tf.jsonl",
+      "records": 5
+    },
+    "tg": {
+      "path": "catalogs/artists/shards/tg.jsonl",
+      "records": 2
+    },
+    "th": {
+      "path": "catalogs/artists/shards/th.jsonl",
+      "records": 98
+    },
+    "ti": {
+      "path": "catalogs/artists/shards/ti.jsonl",
+      "records": 106
+    },
+    "tj": {
+      "path": "catalogs/artists/shards/tj.jsonl",
+      "records": 2
+    },
+    "tk": {
+      "path": "catalogs/artists/shards/tk.jsonl",
+      "records": 30
+    },
+    "tl": {
+      "path": "catalogs/artists/shards/tl.jsonl",
+      "records": 7
+    },
+    "tm": {
+      "path": "catalogs/artists/shards/tm.jsonl",
+      "records": 7
+    },
+    "tn": {
+      "path": "catalogs/artists/shards/tn.jsonl",
+      "records": 8
+    },
+    "to": {
+      "path": "catalogs/artists/shards/to.jsonl",
+      "records": 714
+    },
+    "tp": {
+      "path": "catalogs/artists/shards/tp.jsonl",
+      "records": 4
+    },
+    "tq": {
+      "path": "catalogs/artists/shards/tq.jsonl",
+      "records": 1
+    },
+    "tr": {
+      "path": "catalogs/artists/shards/tr.jsonl",
+      "records": 49
+    },
+    "ts": {
+      "path": "catalogs/artists/shards/ts.jsonl",
+      "records": 307
+    },
+    "tt": {
+      "path": "catalogs/artists/shards/tt.jsonl",
+      "records": 23
+    },
+    "tu": {
+      "path": "catalogs/artists/shards/tu.jsonl",
+      "records": 66
+    },
+    "tw": {
+      "path": "catalogs/artists/shards/tw.jsonl",
+      "records": 26
+    },
+    "tx": {
+      "path": "catalogs/artists/shards/tx.jsonl",
+      "records": 1
+    },
+    "ty": {
+      "path": "catalogs/artists/shards/ty.jsonl",
+      "records": 40
+    },
+    "tz": {
+      "path": "catalogs/artists/shards/tz.jsonl",
+      "records": 3
+    },
+    "u0": {
+      "path": "catalogs/artists/shards/u0.jsonl",
+      "records": 1
+    },
+    "u2": {
+      "path": "catalogs/artists/shards/u2.jsonl",
+      "records": 3
+    },
+    "u3": {
+      "path": "catalogs/artists/shards/u3.jsonl",
+      "records": 1
+    },
+    "u4": {
+      "path": "catalogs/artists/shards/u4.jsonl",
+      "records": 2
+    },
+    "u5": {
+      "path": "catalogs/artists/shards/u5.jsonl",
+      "records": 1
+    },
+    "u8": {
+      "path": "catalogs/artists/shards/u8.jsonl",
+      "records": 1
+    },
+    "u9": {
+      "path": "catalogs/artists/shards/u9.jsonl",
+      "records": 1
+    },
+    "ua": {
+      "path": "catalogs/artists/shards/ua.jsonl",
+      "records": 1
+    },
+    "ub": {
+      "path": "catalogs/artists/shards/ub.jsonl",
+      "records": 9
+    },
+    "uc": {
+      "path": "catalogs/artists/shards/uc.jsonl",
+      "records": 18
+    },
+    "ud": {
+      "path": "catalogs/artists/shards/ud.jsonl",
+      "records": 17
+    },
+    "ue": {
+      "path": "catalogs/artists/shards/ue.jsonl",
+      "records": 40
+    },
+    "uf": {
+      "path": "catalogs/artists/shards/uf.jsonl",
+      "records": 4
+    },
+    "ug": {
+      "path": "catalogs/artists/shards/ug.jsonl",
+      "records": 21
+    },
+    "uh": {
+      "path": "catalogs/artists/shards/uh.jsonl",
+      "records": 5
+    },
+    "ui": {
+      "path": "catalogs/artists/shards/ui.jsonl",
+      "records": 14
+    },
+    "uj": {
+      "path": "catalogs/artists/shards/uj.jsonl",
+      "records": 7
+    },
+    "uk": {
+      "path": "catalogs/artists/shards/uk.jsonl",
+      "records": 30
+    },
+    "ul": {
+      "path": "catalogs/artists/shards/ul.jsonl",
+      "records": 15
+    },
+    "um": {
+      "path": "catalogs/artists/shards/um.jsonl",
+      "records": 125
+    },
+    "un": {
+      "path": "catalogs/artists/shards/un.jsonl",
+      "records": 137
+    },
+    "uo": {
+      "path": "catalogs/artists/shards/uo.jsonl",
+      "records": 16
+    },
+    "up": {
+      "path": "catalogs/artists/shards/up.jsonl",
+      "records": 5
+    },
+    "uq": {
+      "path": "catalogs/artists/shards/uq.jsonl",
+      "records": 1
+    },
+    "ur": {
+      "path": "catalogs/artists/shards/ur.jsonl",
+      "records": 105
+    },
+    "us": {
+      "path": "catalogs/artists/shards/us.jsonl",
+      "records": 103
+    },
+    "ut": {
+      "path": "catalogs/artists/shards/ut.jsonl",
+      "records": 53
+    },
+    "uu": {
+      "path": "catalogs/artists/shards/uu.jsonl",
+      "records": 17
+    },
+    "uv": {
+      "path": "catalogs/artists/shards/uv.jsonl",
+      "records": 1
+    },
+    "uw": {
+      "path": "catalogs/artists/shards/uw.jsonl",
+      "records": 3
+    },
+    "ux": {
+      "path": "catalogs/artists/shards/ux.jsonl",
+      "records": 3
+    },
+    "uy": {
+      "path": "catalogs/artists/shards/uy.jsonl",
+      "records": 8
+    },
+    "uz": {
+      "path": "catalogs/artists/shards/uz.jsonl",
+      "records": 30
+    },
+    "v1": {
+      "path": "catalogs/artists/shards/v1.jsonl",
+      "records": 1
+    },
+    "v8": {
+      "path": "catalogs/artists/shards/v8.jsonl",
+      "records": 1
+    },
+    "va": {
+      "path": "catalogs/artists/shards/va.jsonl",
+      "records": 48
+    },
+    "vc": {
+      "path": "catalogs/artists/shards/vc.jsonl",
+      "records": 1
+    },
+    "ve": {
+      "path": "catalogs/artists/shards/ve.jsonl",
+      "records": 54
+    },
+    "vg": {
+      "path": "catalogs/artists/shards/vg.jsonl",
+      "records": 3
+    },
+    "vh": {
+      "path": "catalogs/artists/shards/vh.jsonl",
+      "records": 2
+    },
+    "vi": {
+      "path": "catalogs/artists/shards/vi.jsonl",
+      "records": 79
+    },
+    "vj": {
+      "path": "catalogs/artists/shards/vj.jsonl",
+      "records": 1
+    },
+    "vk": {
+      "path": "catalogs/artists/shards/vk.jsonl",
+      "records": 1
+    },
+    "vl": {
+      "path": "catalogs/artists/shards/vl.jsonl",
+      "records": 4
+    },
+    "vm": {
+      "path": "catalogs/artists/shards/vm.jsonl",
+      "records": 3
+    },
+    "vo": {
+      "path": "catalogs/artists/shards/vo.jsonl",
+      "records": 24
+    },
+    "vr": {
+      "path": "catalogs/artists/shards/vr.jsonl",
+      "records": 3
+    },
+    "vs": {
+      "path": "catalogs/artists/shards/vs.jsonl",
+      "records": 2
+    },
+    "vt": {
+      "path": "catalogs/artists/shards/vt.jsonl",
+      "records": 2
+    },
+    "vu": {
+      "path": "catalogs/artists/shards/vu.jsonl",
+      "records": 6
+    },
+    "vv": {
+      "path": "catalogs/artists/shards/vv.jsonl",
+      "records": 5
+    },
+    "vx": {
+      "path": "catalogs/artists/shards/vx.jsonl",
+      "records": 1
+    },
+    "vy": {
+      "path": "catalogs/artists/shards/vy.jsonl",
+      "records": 4
+    },
+    "vz": {
+      "path": "catalogs/artists/shards/vz.jsonl",
+      "records": 1
+    },
+    "w0": {
+      "path": "catalogs/artists/shards/w0.jsonl",
+      "records": 1
+    },
+    "w1": {
+      "path": "catalogs/artists/shards/w1.jsonl",
+      "records": 1
+    },
+    "w2": {
+      "path": "catalogs/artists/shards/w2.jsonl",
+      "records": 1
+    },
+    "w3": {
+      "path": "catalogs/artists/shards/w3.jsonl",
+      "records": 1
+    },
+    "w5": {
+      "path": "catalogs/artists/shards/w5.jsonl",
+      "records": 1
+    },
+    "wa": {
+      "path": "catalogs/artists/shards/wa.jsonl",
+      "records": 320
+    },
+    "wb": {
+      "path": "catalogs/artists/shards/wb.jsonl",
+      "records": 2
+    },
+    "wc": {
+      "path": "catalogs/artists/shards/wc.jsonl",
+      "records": 1
+    },
+    "wd": {
+      "path": "catalogs/artists/shards/wd.jsonl",
+      "records": 3
+    },
+    "we": {
+      "path": "catalogs/artists/shards/we.jsonl",
+      "records": 59
+    },
+    "wf": {
+      "path": "catalogs/artists/shards/wf.jsonl",
+      "records": 1
+    },
+    "wg": {
+      "path": "catalogs/artists/shards/wg.jsonl",
+      "records": 2
+    },
+    "wh": {
+      "path": "catalogs/artists/shards/wh.jsonl",
+      "records": 43
+    },
+    "wi": {
+      "path": "catalogs/artists/shards/wi.jsonl",
+      "records": 55
+    },
+    "wj": {
+      "path": "catalogs/artists/shards/wj.jsonl",
+      "records": 2
+    },
+    "wk": {
+      "path": "catalogs/artists/shards/wk.jsonl",
+      "records": 3
+    },
+    "wl": {
+      "path": "catalogs/artists/shards/wl.jsonl",
+      "records": 5
+    },
+    "wn": {
+      "path": "catalogs/artists/shards/wn.jsonl",
+      "records": 2
+    },
+    "wo": {
+      "path": "catalogs/artists/shards/wo.jsonl",
+      "records": 82
+    },
+    "wq": {
+      "path": "catalogs/artists/shards/wq.jsonl",
+      "records": 1
+    },
+    "wr": {
+      "path": "catalogs/artists/shards/wr.jsonl",
+      "records": 5
+    },
+    "ws": {
+      "path": "catalogs/artists/shards/ws.jsonl",
+      "records": 5
+    },
+    "wt": {
+      "path": "catalogs/artists/shards/wt.jsonl",
+      "records": 3
+    },
+    "wu": {
+      "path": "catalogs/artists/shards/wu.jsonl",
+      "records": 36
+    },
+    "ww": {
+      "path": "catalogs/artists/shards/ww.jsonl",
+      "records": 7
+    },
+    "wy": {
+      "path": "catalogs/artists/shards/wy.jsonl",
+      "records": 1
+    },
+    "wz": {
+      "path": "catalogs/artists/shards/wz.jsonl",
+      "records": 1
+    },
+    "x4": {
+      "path": "catalogs/artists/shards/x4.jsonl",
+      "records": 1
+    },
+    "x6": {
+      "path": "catalogs/artists/shards/x6.jsonl",
+      "records": 2
+    },
+    "xa": {
+      "path": "catalogs/artists/shards/xa.jsonl",
+      "records": 7
+    },
+    "xb": {
+      "path": "catalogs/artists/shards/xb.jsonl",
+      "records": 3
+    },
+    "xc": {
+      "path": "catalogs/artists/shards/xc.jsonl",
+      "records": 2
+    },
+    "xd": {
+      "path": "catalogs/artists/shards/xd.jsonl",
+      "records": 3
+    },
+    "xe": {
+      "path": "catalogs/artists/shards/xe.jsonl",
+      "records": 13
+    },
+    "xf": {
+      "path": "catalogs/artists/shards/xf.jsonl",
+      "records": 1
+    },
+    "xg": {
+      "path": "catalogs/artists/shards/xg.jsonl",
+      "records": 1
+    },
+    "xh": {
+      "path": "catalogs/artists/shards/xh.jsonl",
+      "records": 2
+    },
+    "xi": {
+      "path": "catalogs/artists/shards/xi.jsonl",
+      "records": 136
+    },
+    "xk": {
+      "path": "catalogs/artists/shards/xk.jsonl",
+      "records": 6
+    },
+    "xl": {
+      "path": "catalogs/artists/shards/xl.jsonl",
+      "records": 5
+    },
+    "xm": {
+      "path": "catalogs/artists/shards/xm.jsonl",
+      "records": 1
+    },
+    "xn": {
+      "path": "catalogs/artists/shards/xn.jsonl",
+      "records": 1
+    },
+    "xo": {
+      "path": "catalogs/artists/shards/xo.jsonl",
+      "records": 8
+    },
+    "xr": {
+      "path": "catalogs/artists/shards/xr.jsonl",
+      "records": 4
+    },
+    "xs": {
+      "path": "catalogs/artists/shards/xs.jsonl",
+      "records": 5
+    },
+    "xt": {
+      "path": "catalogs/artists/shards/xt.jsonl",
+      "records": 5
+    },
+    "xu": {
+      "path": "catalogs/artists/shards/xu.jsonl",
+      "records": 21
+    },
+    "xw": {
+      "path": "catalogs/artists/shards/xw.jsonl",
+      "records": 1
+    },
+    "xx": {
+      "path": "catalogs/artists/shards/xx.jsonl",
+      "records": 16
+    },
+    "xy": {
+      "path": "catalogs/artists/shards/xy.jsonl",
+      "records": 3
+    },
+    "xz": {
+      "path": "catalogs/artists/shards/xz.jsonl",
+      "records": 1
+    },
+    "y0": {
+      "path": "catalogs/artists/shards/y0.jsonl",
+      "records": 2
+    },
+    "y2": {
+      "path": "catalogs/artists/shards/y2.jsonl",
+      "records": 1
+    },
+    "y4": {
+      "path": "catalogs/artists/shards/y4.jsonl",
+      "records": 2
+    },
+    "y7": {
+      "path": "catalogs/artists/shards/y7.jsonl",
+      "records": 1
+    },
+    "ya": {
+      "path": "catalogs/artists/shards/ya.jsonl",
+      "records": 600
+    },
+    "yb": {
+      "path": "catalogs/artists/shards/yb.jsonl",
+      "records": 1
+    },
+    "yc": {
+      "path": "catalogs/artists/shards/yc.jsonl",
+      "records": 5
+    },
+    "yd": {
+      "path": "catalogs/artists/shards/yd.jsonl",
+      "records": 3
+    },
+    "ye": {
+      "path": "catalogs/artists/shards/ye.jsonl",
+      "records": 58
+    },
+    "yf": {
+      "path": "catalogs/artists/shards/yf.jsonl",
+      "records": 1
+    },
+    "yg": {
+      "path": "catalogs/artists/shards/yg.jsonl",
+      "records": 4
+    },
+    "yi": {
+      "path": "catalogs/artists/shards/yi.jsonl",
+      "records": 59
+    },
+    "yj": {
+      "path": "catalogs/artists/shards/yj.jsonl",
+      "records": 4
+    },
+    "yk": {
+      "path": "catalogs/artists/shards/yk.jsonl",
+      "records": 15
+    },
+    "yl": {
+      "path": "catalogs/artists/shards/yl.jsonl",
+      "records": 2
+    },
+    "ym": {
+      "path": "catalogs/artists/shards/ym.jsonl",
+      "records": 8
+    },
+    "yn": {
+      "path": "catalogs/artists/shards/yn.jsonl",
+      "records": 4
+    },
+    "yo": {
+      "path": "catalogs/artists/shards/yo.jsonl",
+      "records": 481
+    },
+    "yp": {
+      "path": "catalogs/artists/shards/yp.jsonl",
+      "records": 2
+    },
+    "yr": {
+      "path": "catalogs/artists/shards/yr.jsonl",
+      "records": 2
+    },
+    "ys": {
+      "path": "catalogs/artists/shards/ys.jsonl",
+      "records": 11
+    },
+    "yt": {
+      "path": "catalogs/artists/shards/yt.jsonl",
+      "records": 8
+    },
+    "yu": {
+      "path": "catalogs/artists/shards/yu.jsonl",
+      "records": 893
+    },
+    "yv": {
+      "path": "catalogs/artists/shards/yv.jsonl",
+      "records": 1
+    },
+    "yw": {
+      "path": "catalogs/artists/shards/yw.jsonl",
+      "records": 1
+    },
+    "yx": {
+      "path": "catalogs/artists/shards/yx.jsonl",
+      "records": 1
+    },
+    "yy": {
+      "path": "catalogs/artists/shards/yy.jsonl",
+      "records": 9
+    },
+    "yz": {
+      "path": "catalogs/artists/shards/yz.jsonl",
+      "records": 6
+    },
+    "z2": {
+      "path": "catalogs/artists/shards/z2.jsonl",
+      "records": 1
+    },
+    "z3": {
+      "path": "catalogs/artists/shards/z3.jsonl",
+      "records": 1
+    },
+    "z6": {
+      "path": "catalogs/artists/shards/z6.jsonl",
+      "records": 2
+    },
+    "za": {
+      "path": "catalogs/artists/shards/za.jsonl",
+      "records": 98
+    },
+    "zb": {
+      "path": "catalogs/artists/shards/zb.jsonl",
+      "records": 4
+    },
+    "zc": {
+      "path": "catalogs/artists/shards/zc.jsonl",
+      "records": 3
+    },
+    "zd": {
+      "path": "catalogs/artists/shards/zd.jsonl",
+      "records": 4
+    },
+    "ze": {
+      "path": "catalogs/artists/shards/ze.jsonl",
+      "records": 129
+    },
+    "zh": {
+      "path": "catalogs/artists/shards/zh.jsonl",
+      "records": 68
+    },
+    "zi": {
+      "path": "catalogs/artists/shards/zi.jsonl",
+      "records": 60
+    },
+    "zk": {
+      "path": "catalogs/artists/shards/zk.jsonl",
+      "records": 5
+    },
+    "zl": {
+      "path": "catalogs/artists/shards/zl.jsonl",
+      "records": 3
+    },
+    "zm": {
+      "path": "catalogs/artists/shards/zm.jsonl",
+      "records": 4
+    },
+    "zn": {
+      "path": "catalogs/artists/shards/zn.jsonl",
+      "records": 1
+    },
+    "zo": {
+      "path": "catalogs/artists/shards/zo.jsonl",
+      "records": 39
+    },
+    "zp": {
+      "path": "catalogs/artists/shards/zp.jsonl",
+      "records": 1
+    },
+    "zq": {
+      "path": "catalogs/artists/shards/zq.jsonl",
+      "records": 1
+    },
+    "zr": {
+      "path": "catalogs/artists/shards/zr.jsonl",
+      "records": 2
+    },
+    "zs": {
+      "path": "catalogs/artists/shards/zs.jsonl",
+      "records": 2
+    },
+    "zt": {
+      "path": "catalogs/artists/shards/zt.jsonl",
+      "records": 2
+    },
+    "zu": {
+      "path": "catalogs/artists/shards/zu.jsonl",
+      "records": 68
+    },
+    "zw": {
+      "path": "catalogs/artists/shards/zw.jsonl",
+      "records": 1
+    },
+    "zx": {
+      "path": "catalogs/artists/shards/zx.jsonl",
+      "records": 4
+    },
+    "zy": {
+      "path": "catalogs/artists/shards/zy.jsonl",
+      "records": 9
+    },
+    "zz": {
+      "path": "catalogs/artists/shards/zz.jsonl",
+      "records": 10
+    }
+  },
+  "license_note": "Source repository had no license file at import time."
+}

@@ -1,0 +1,40 @@
+﻿{
+    "prompt_id":  "0658f255-e06c-423b-ab9c-c5f8aaa3895b",
+    "host":  "http://127.0.0.1:8188",
+    "completed_at":  "2026-07-18T12:17:36Z",
+    "changes":  [
+                    {
+                        "key":  "positive_prompt",
+                        "node_id":  "9",
+                        "input":  "text",
+                        "value":  "1girl, solo, white hair, very long hair, yellow eyes, right-facing profile, looking right, side view, upper body, medium shot, character on the right third of the frame, head near upper-right, windblown hair streaming to the left across the frame, black high collar, red and black coat, red and black abstract graphic background, flat colors, bold black shapes, red background, simple background, (right-facing profile:1.35), (character on the right third of the frame:1.30), (medium shot:1.25), (windblown hair streaming to the left:1.25), (flat colors:1.20)"
+                    },
+                    {
+                        "key":  "negative_prompt",
+                        "node_id":  "6",
+                        "input":  "text",
+                        "value":  "bad anatomy, bad hands, bad feet, watermark, censored, text, blurry, close-up, extreme close-up, facing left, looking left, character on left side of frame, centered composition, oily skin, highlight reflections, photographic background"
+                    },
+                    {
+                        "key":  "seed",
+                        "node_id":  "3",
+                        "input":  "seed",
+                        "value":  52
+                    },
+                    {
+                        "key":  "width",
+                        "node_id":  "2",
+                        "input":  "width",
+                        "value":  1536
+                    },
+                    {
+                        "key":  "height",
+                        "node_id":  "2",
+                        "input":  "height",
+                        "value":  1024
+                    }
+                ],
+    "saved_images":  [
+                         "v0\\\\experiments\\\\crms-01663-t2i\\\\run-001\\\\outputs\\\\CRMS_01663_round03_00001_.png"
+                     ]
+}

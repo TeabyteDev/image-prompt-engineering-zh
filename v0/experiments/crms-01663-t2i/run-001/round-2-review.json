@@ -1,0 +1,29 @@
+﻿{
+  "candidate": "outputs/CRMS_01663_round02_00001_.png",
+  "breakdown": {
+    "composition": 9,
+    "subject": 22,
+    "light_environment": 10,
+    "style_material": 12
+  },
+  "largest_mismatches": [
+    "The reference places the face and torso on the right, facing right; this candidate remains on the left and faces left.",
+    "The candidate remains a close-up instead of the reference's looser chest-up portrait with hair occupying the left half.",
+    "The reference has a flat, high-contrast red-and-black graphic composition; this candidate still has a mostly dark painterly background and glossy rendering."
+  ],
+  "prompt_delta": [
+    "Added explicit right-facing, right-side placement, medium framing, leftward hair flow, and red-black background terms.",
+    "Added exclusions for close-up, left-facing, and centered composition."
+  ],
+  "parameter_delta": {
+    "seed": 54,
+    "steps": 50,
+    "cfg": 5.4,
+    "sampler": "dpmpp_2m",
+    "scheduler": "normal"
+  },
+  "control_delta": {
+    "mode": "t2i",
+    "lora_replacement": "画风MING-明光霓影.7RU3.safetensors"
+  }
+}
